@@ -84,7 +84,7 @@ If I don't have the phone on hand, I can't do anything... but you do! and it wil
 I'd gladly add your list into this software! 
 
 See the [How to contribute section](https://gitlab.com/W1nst0n/universal-android-debloater/-/wikis/home#how-to-contribute)
-
+***
 ### Help, my phone is stuck in a bootloop!
 
 Common steps to perform a full reset:
@@ -93,3 +93,4 @@ Common steps to perform a full reset:
 1. Wait for vibration
 1. Instantaneously (upon vibration), hold vol up key
 1. Proceed and perform a "clear data"
+***
