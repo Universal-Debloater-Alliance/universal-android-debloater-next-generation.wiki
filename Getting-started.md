@@ -7,62 +7,13 @@
 - From the settings, disconnect from any OEM accounts (when you delete an OEM
   account package it could lock you on the lock screen because the phone can't
   associate your identity anymore)
-- Install ADB (see the instructions by clicking on your OS below):
+- Install ADB (see the instructions by clicking on your OS below). For alternative instructions, see [this XDA-article](https://www.xda-developers.com/install-adb-windows-macos-linux/#how-to-set-up-adb-on-your-computer).
   <p>
   <details>
   <summary>LINUX</summary>
 
-  - Install _Android platform tools_ on your PC :
-
-  Debian Base:
-
-  ```bash
-  sudo apt install android-sdk-platform-tools
-  ```
-
-  Arch-Linux Base:
-
-  ```bash
-  sudo pacman -S android-tools
-  ```
-
-  Red Hat Base:
-
-  ```bash
-  sudo yum install android-tools
-  ```
-
-  OpenSUSE Base:
-
-  ```bash
-  sudo zypper install android-tools
-  ```
-
-  Gentoo Base:
-
-  ```bash
-  sudo emerge -av dev-util/android-tools
-  ```
-
-  NixOS Base:
-
-  ```bash
-  sudo nix-shell -p android-tools
-  ```
-  
-  Alpine Linux or FreeBSD Base:
-
-  ```bash
-  sudo pkg install android-tools
-  ```
-  
-  Fedora Base:
-  
-  ```bash
-  sudo dnf install android-tools
-  ```
-  
-  Replace sudo with doas depending on what you use
+  - Install the Android Platform Tools (either `android-tools` ) with the by you used package manager.
+    Replace `sudo` with `doas` depending on what you use.
   
   </details>
   </p>
