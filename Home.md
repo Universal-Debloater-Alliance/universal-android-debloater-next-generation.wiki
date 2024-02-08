@@ -65,6 +65,7 @@ NB: System apps cannot truly be uninstalled without root (see the [FAQ](https://
 | USA     | T-Mobile, Verizon, Sprint, AT&T |
 | Germany | Telekom                         |
 | UK      | EE                              |
+| Italy   | TIM, Vodafone
 
 To get started, please read the _[FAQ](FAQ)_ and the _[Getting started](Getting-started) page_.
 
