@@ -12,8 +12,7 @@
   <details>
   <summary>LINUX</summary>
 
-  - Install the Android Platform Tools (either `android-tools` ) with the by you used package manager.
-    Replace `sudo` with `doas` depending on what you use.
+  - Install the Android Platform Tools (either `android-tools` or `adb`) with your package manager of choice.
   
   </details>
   </p>
