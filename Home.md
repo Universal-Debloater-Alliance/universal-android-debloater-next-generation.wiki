@@ -37,6 +37,7 @@ NB: System apps cannot truly be uninstalled without root (see the [FAQ](https://
 * [x] Honor
 * [ ] HTC
 * [x] Huawei
+* [x] Infinix
 * [x] iQOO
 * [x] LG
 * [x] Lenovo
