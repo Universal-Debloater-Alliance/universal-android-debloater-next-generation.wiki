@@ -53,7 +53,7 @@ NB: System apps cannot truly be uninstalled without root (see the [FAQ](https://
 * [x] Tecno
 * [x] TCL
 * [x] Unihertz
-* [x] Vivo/iQOO
+* [x] Vivo
 * [x] Wiko
 * [x] Xiaomi
 * [x] ZTE
