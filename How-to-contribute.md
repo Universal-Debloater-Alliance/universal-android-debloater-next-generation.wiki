@@ -6,7 +6,7 @@ You can also add new packages :
 
 2) Try to document each new package and [create a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) or [create an issue](https://github.com/0x192/universal-android-debloater/issues/new/choose).
 
-The UAD list is a JSON list that can be found [here](https://github.com/0x192/universal-android-debloater/blob/main/resources/assets/uad_lists.json).
+The UAD-ng list is a JSON list that can be found [here](Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/main/resources/assets/uad_lists.json).
 
 A package is defined like this:
 
