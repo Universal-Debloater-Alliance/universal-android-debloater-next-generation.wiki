@@ -32,13 +32,30 @@ A package is defined like this:
 - [Apktool](https://ibotpeaches.github.io/Apktool/)
 - [Bytecode Viewer](https://github.com/Konloch/bytecode-viewer)
 
+### Extracting packages
+
+#### Connecting your device
+
+1. Download ADB from [here](https://developer.android.com/tools/adb), unzip it and open a terminal in the ADB folder
+1. Enable and go to developer options (Settings -> about -> 4 taps on build info) on your phone
+1. Enable USB debugging
+1. In the terminal you opened before type `adb devices`
+1. Now accept the pop-up on your device
+
+#### Listing packages
+
+1. To list all the packages on the phone type `adb shell pm list packages`
+1. Let's say there's a package you need to extract, type `adb shell pm path com.test`
+1. You'll get something like `package:/odm/overlay/test.apk`
+1. You delete the `package:` part and copy the rest, so for example `/odm/overlay/test.apk`
+1. Now you take the APK from the device by `adb pull /odm/overlay/test.apk`
+1. Finally, you have the APK file on your PC (in the folder where you opened your terminal)
+
 ### Useful apps
 
-[SD Maid Apps checker feature](https://play.google.com/store/apps/details?id=eu.thedarken.sdm) can be useful to find info about the packages. 
-
-[Stanley app](https://f-droid.org/en/packages/fr.xgouchet.packageexplorer/) or [Apps_packages_info](https://f-droid.org/en/packages/com.oF2pks.applicationsinfo/) on F-droid are also handy.
-
-[Logcat Reader](https://f-droid.org/en/packages/com.dp.logcatapp/) to easily access device logs
+- [SD Maid Apps checker feature](https://play.google.com/store/apps/details?id=eu.thedarken.sdm) can be useful to find info about the packages. 
+- [Stanley app](https://f-droid.org/en/packages/fr.xgouchet.packageexplorer/) or [Apps_packages_info](https://f-droid.org/en/packages/com.oF2pks.applicationsinfo/) on F-droid are also handy.
+- [Logcat Reader](https://f-droid.org/en/packages/com.dp.logcatapp/) to easily access device logs
 
 ### Useful online services
 - [Pithus](https://beta.pithus.org/)
