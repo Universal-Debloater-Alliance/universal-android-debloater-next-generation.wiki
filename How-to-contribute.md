@@ -11,8 +11,7 @@ The UAD-ng list is a JSON list that can be found [here](Universal-Debloater-Alli
 A package is defined like this:
 
 ```json
-{
-    "id": "com.google.mainline.telemetry",
+"com.google.mainline.telemetry": {
     "list": "Google",
     "description": "First line of the a description\nThis is a new line",
     "dependencies": null,
@@ -34,7 +33,7 @@ A package is defined like this:
 
 ### Extracting packages
 
-#### Connecting your device
+#### Connecting your device (using a cable)
 
 1. Download ADB from [here](https://developer.android.com/tools/adb), unzip it and open a terminal in the ADB folder
 1. Enable and go to developer options (Settings -> about -> 4 taps on build info) on your phone
@@ -42,13 +41,33 @@ A package is defined like this:
 1. In the terminal you opened before type `adb devices`
 1. Now accept the pop-up on your device
 
-#### Listing packages
+#### Connecting your device (using Wireless ADB)
+
+1. Download ADB from [here](https://developer.android.com/tools/adb), unzip it and open a terminal in the ADB folder
+1. Enable and go to developer options (Settings -> about -> 4 taps on build info) on your phone
+1. Enable Wireless ADB debugging
+1. Enable USB debugging
+1. In the terminal you opened before type `adb connect IP` (IP = device IP)
+1. Now accept the pop-up on your device
+
+#### Listing packages (using a cable)
 
 1. To list all the packages on the phone type `adb shell pm list packages`
 1. Let's say there's a package you need to extract, type `adb shell pm path com.test`
 1. You'll get something like `package:/odm/overlay/test.apk`
 1. You delete the `package:` part and copy the rest, so for example `/odm/overlay/test.apk`
 1. Now you take the APK from the device by `adb pull /odm/overlay/test.apk`
+1. Finally, you have the APK file on your PC (in the folder where you opened your terminal)
+
+#### Listing packages (using Wireless ADB)
+
+**Note:** if you only connected to one device there's no need to keep using `-s [IP address]`
+
+1. To list all the packages on the phone type `adb -s 192.168.1.10 shell pm list packages`
+1. Let's say there's a package you need to extract, type `adb -s 192.168.1.10 shell pm path com.test`
+1. You'll get something like `package:/odm/overlay/test.apk`
+1. You delete the `package:` part and copy the rest, so for example `/odm/overlay/test.apk`
+1. Now you take the APK from the device by `adb -s 192.168.1.10 pull /odm/overlay/test.apk`
 1. Finally, you have the APK file on your PC (in the folder where you opened your terminal)
 
 ### Useful apps
