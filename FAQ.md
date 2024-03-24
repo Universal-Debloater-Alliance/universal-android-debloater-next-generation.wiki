@@ -7,13 +7,12 @@
 ### Where are the logfiles?
 UAD write logs to the user’s cache directory ([see more](https://docs.rs/dirs/latest/dirs/fn.cache_dir.html))
 
-**Linux**: `$XDG_CACHE_HOME/uad` or `$HOME/.cache/uad` (e.g: `/home/alice/uad/`)
-
-**Windows**: `Win` + `R` => `%LOCALAPPDATA%\uad` (e.g: `C:\Users\alice\AppData\Local\uad`)
-
-**MacOS**: `$HOME/Library/Caches/uad` (e.g: `/Users/alice/Library/Caches/uad/`)
+* **Linux**: `$XDG_CACHE_HOME/uad` or `$HOME/.cache/uad` (e.g: `/home/alice/uad/`)
+* **Windows**: `Win` + `R` => `%LOCALAPPDATA%\uad` (e.g: `C:\Users\alice\AppData\Local\uad`)
+* **MacOS**: `$HOME/Library/Caches/uad` (e.g: `/Users/alice/Library/Caches/uad/`)
 
 **Note:** You can easily locate the logfiles from UAD by pressing the `Locate the logfiles` button in the `About` section.
+
 ### How is it possible to delete a system package without root permission?
 
 It's actually not possible.
