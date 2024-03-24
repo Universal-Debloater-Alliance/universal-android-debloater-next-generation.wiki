@@ -1,5 +1,3 @@
-# Welcome to the wiki.
-
 ## Summary
 
 This is a detached fork of the [UAD project](https://github.com/0x192/universal-android-debloater), which aims to improve privacy and battery performance by removing unnecessary and obscure system apps.
@@ -28,35 +26,36 @@ NB: System apps cannot truly be uninstalled without root (see the [FAQ](https://
 - Qualcomm / Mediatek / Miscellaneous
 
 ## Manufacturers debloat lists
-* [ ] Archos
-* [x] Asus
-* [ ] Blackberry
-* [x] Fairphone
-* [ ] Gionee
-* [x] Google
-* [x] Honor
-* [ ] HTC
-* [x] Huawei
-* [x] Infinix
-* [x] iQOO
-* [x] LG
-* [x] Lenovo
-* [x] Motorola
-* [x] Nokia
-* [x] Nubia
-* [x] Nothing Phone
-* [x] OnePlus
-* [x] Oppo
-* [x] Realme
-* [x] Samsung
-* [x] Sony
-* [x] Tecno
-* [x] TCL
-* [x] Unihertz
-* [x] Vivo
-* [x] Wiko
-* [x] Xiaomi
-* [x] ZTE
+
+- [ ] Archos
+- [x] Asus
+- [ ] Blackberry
+- [x] Fairphone
+- [ ] Gionee
+- [x] Google
+- [x] Honor
+- [ ] HTC
+- [x] Huawei
+- [x] Infinix
+- [x] iQOO
+- [x] LG
+- [x] Lenovo
+- [x] Motorola
+- [x] Nokia
+- [x] Nubia
+- [x] Nothing Phone
+- [x] OnePlus
+- [x] Oppo
+- [x] Realme
+- [x] Samsung
+- [x] Sony
+- [x] Tecno
+- [x] TCL
+- [x] Unihertz
+- [x] Vivo
+- [x] Wiko
+- [x] Xiaomi
+- [x] ZTE
 
 ## Mobile carriers debloat lists
 
@@ -66,10 +65,11 @@ NB: System apps cannot truly be uninstalled without root (see the [FAQ](https://
 | USA     | T-Mobile, Verizon, Sprint, AT&T |
 | Germany | Telekom                         |
 | UK      | EE                              |
-| Italy   | TIM, Vodafone
+| Italy   | TIM, Vodafone                   |
 
 To get started, please read the _[FAQ](FAQ)_ and the _[Getting started](Getting-started) page_.
 
-Worth reading: 
+Worth reading:
+
 - [An Analysis of Pre-installed Android Software](https://www.researchgate.net/publication/332932516_An_Analysis_of_Pre-installed_Android_Software)
 - [Android Mobile OS Snooping By Samsung, Xiaomi, Huawei and Realme Handsets](https://www.scss.tcd.ie/Doug.Leith/Android_privacy_report.pdf)

@@ -1,5 +1,3 @@
-## Getting started
-
 - **Read the [FAQ](FAQ)!**
 - **Do a proper backup of your data! You can never be too careful!**
 - Enable _Developer Options_ on your smartphone.
