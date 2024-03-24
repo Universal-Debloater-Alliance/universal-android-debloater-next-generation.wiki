@@ -28,7 +28,7 @@ Without the right to mount */SYSTEM* as read-write, it is thus impossible to del
 
 ***
 
-## So what is the point if you can't delete packages from */SYSTEM* ?
+## So what is the point if you can't delete packages from */SYSTEM*?
 
 The good thing is you can prevent any package to be loaded in memory. That's the trick. Even after a reboot, these process will not be waken up.
 This software clears all the system bloat in /DATA and freezes these packages by *uninstalling* them for all the users. That means for the current user (0) and for any other user's profile.
@@ -72,7 +72,7 @@ This will needs root. You can't really do anything without root on those really 
 
 ***
 
-## Is this software safe ?
+## Is this software safe?
 
 Yes, but only in the sense that you can't brick your phone. You *shouldn't* encounter bootloop but... I can't guarantee it 100%.
 
@@ -84,7 +84,7 @@ If you plan to replace stock apps (Gallery, Videos etc...) by other apps, I'd li
 
 ***
 
-## There is no debloat list for my phone's brand. Can you add it ?
+## There is no debloat list for my phone's brand. Can you add it?
 
 If I don't have the phone on hand, I can't do anything... but you do! and it will be very nice if you can do it ! :smiley:
 
