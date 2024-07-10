@@ -5,7 +5,7 @@
 - From the settings, disconnect from any OEM accounts (when you delete an OEM
   account package it could lock you on the lock screen because the phone can't
   associate your identity anymore)
-- Install ADB (see the instructions by clicking on your OS below). For alternative instructions, see [this XDA-article](https://www.xda-developers.com/install-adb-windows-macos-linux/#how-to-set-up-adb-on-your-computer).
+- Install ADB (see the instructions by clicking on your OS below). Official source [here](https://developer.android.com/tools/releases/platform-tools#downloads). For alternative instructions, see [this XDA-article](https://www.xda-developers.com/install-adb-windows-macos-linux/#how-to-set-up-adb-on-your-computer).
   <p>
   <details>
   <summary>LINUX</summary>
