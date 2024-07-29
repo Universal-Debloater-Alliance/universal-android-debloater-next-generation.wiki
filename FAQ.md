@@ -3,8 +3,6 @@
 - `Expert` -- Breaks widespread and/or important functionality, but nothing important to the basic operation of the operating system. Removing an `Expert` package *should not* bootloop the device (unless mentioned in the description) but we can't guarantee it 100%.
 - `Unsafe` -- Can break vital parts of the operating system. Removing an `Unsafe` package have an extremely high risk of bootlooping your device.
 
-***
-
 ## Where are the logfiles?
 
 UAD write logs to the user’s cache directory ([see more](https://docs.rs/dirs/latest/dirs/fn.cache_dir.html))
@@ -15,6 +13,8 @@ UAD write logs to the user’s cache directory ([see more](https://docs.rs/dirs/
 
 > [!tip]
 > You can easily locate the logfiles from UAD-ng by pressing the `Locate the logfiles` button in the `About` section.
+
+***
 
 ## How is it possible to delete a system package without root permission?
 
@@ -42,6 +42,7 @@ This software clears all the system bloat in `/data` and freezes these packages 
 ## Why is the *disable mode setting* not available for my device?
 
 Before Android 6.x (Marshmallow), `pm disable <package>` or `pm disable-user --user <user> <package>` can't be used without root permission.
+
 ***
 
 ## What are the ADB commands used by UAD?
@@ -95,6 +96,7 @@ If I don't have the phone on hand, I can't do anything... but you do! and it wil
 We'd gladly add your list into this software!
 
 See the [How to contribute section](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/How-to-contribute)
+
 ***
 
 ## I've removed multiple apps, and have encountered problems
@@ -108,6 +110,8 @@ You should do a [binary search](https://en.wikipedia.org/wiki/Binary_search), si
 This method has some caveats:
 - If the issue is caused by *multiple* apps being dependencies of some other app, it'll be very hard to find which ones you should restore
 - In the worst case, there might be **multiple layers** of dependencies: where multiple apps are responsible for the same feature, and each app has multiple dependencies
+
+***
 
 ## Help! my phone is stuck in a bootloop
 
