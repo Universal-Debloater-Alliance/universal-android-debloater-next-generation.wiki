@@ -108,8 +108,10 @@ You should do a [binary search](https://en.wikipedia.org/wiki/Binary_search), si
 2. Repeat until you've found the app you need
 
 This method has some caveats:
-- If the issue is caused by *multiple* apps being dependencies of some other app, it'll be very hard to find which ones you should restore
-- In the worst case, there might be **multiple layers** of dependencies: where multiple apps are responsible for the same feature, and each app has multiple dependencies
+- If the issue is caused by *multiple* apps being dependencies, it'll be hard to find which ones you should restore, as your selection may not be sorted
+- In the worst case, there might be **multiple layers** of dependencies: where multiple apps are responsible for the same feature, and each app has multiple recursive dependencies
+
+You could try a **linear-search after** a binary-search. That way, you can narrow the set of packs to a small group, then uninstall/restore one-by-one until you find the smallest set
 
 ***
 
