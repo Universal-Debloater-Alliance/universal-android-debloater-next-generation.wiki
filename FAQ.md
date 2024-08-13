@@ -101,7 +101,9 @@ See the [How to contribute section](https://github.com/Universal-Debloater-Allia
 
 ## I've removed multiple apps, and have encountered problems
 
-You should do a [binary search](https://en.wikipedia.org/wiki/Binary_search), similar to how [`git bisect`](https://git-scm.com/docs/git-bisect) works:
+The 1st thing to do is **read the descriptions** of your recently-removed packs, and restore the ones that might be related to the broken feature.
+
+If that fails, you should do a [binary search](https://en.wikipedia.org/wiki/Binary_search), similar to how [`git bisect`](https://git-scm.com/docs/git-bisect) works:
 1. Restore half of the apps you've uninstalled recently.
 	- If issue persists, restore the _other_ half and (optionally) _re-uninstall_ current half.
 	- If issue is fixed, re-uninstall half of the apps within the half you've just restored (quarter of total)
