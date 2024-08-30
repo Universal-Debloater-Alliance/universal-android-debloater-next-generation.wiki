@@ -4,7 +4,7 @@ You can also add new packages :
 
 1) All non documented packages can be displayed by selecting the **unlisted** filter.
 
-2) Try to document each new package and [create a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) or [create an issue](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/new/choose).
+2) Try to document each new package and [create a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) (please [read this](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/main/CONTRIBUTING.md) first) or [create an issue](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/new/choose).
 
 The UAD-ng list is a JSON list that can be found [here](Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/main/resources/assets/uad_lists.json).
 
