@@ -52,7 +52,7 @@
 
 **NOTES:**
 
-- For Linux users, if UAD-ng doesn't run: make sure it has the necessary permissions (`ls -l`). It requires execution permissions.
+- For Linux users, if UAD-ng doesn't run: make sure it has the necessary permissions (`stat -c%A uad-ng-linux`). It requires execution permissions.
 To add execution permissions, perform the following: `chmod +x ./uad-ng-linux`.
 - Chinese phone users may need to use the AOSP list to remove some stock
 apps because those Chinese manufacturers (especially Xiaomi and Huawei) have been
