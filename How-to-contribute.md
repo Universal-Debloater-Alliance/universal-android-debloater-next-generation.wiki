@@ -44,12 +44,8 @@ A package is defined like this:
 
 #### Connecting your device (using Wireless ADB)
 
-1. Download ADB from [here](https://developer.android.com/tools/adb), unzip it and open a terminal in the ADB folder
-1. Enable and go to developer options (Settings -> about -> 4 taps on build info) on your phone
-1. Enable Wireless ADB debugging
-1. Enable USB debugging
-1. In the terminal you opened before type `adb connect IP` (IP = device IP)
-1. Now accept the pop-up on your device
+- [Android 11+](https://developer.android.com/tools/adb#wireless-android11-command-line)
+- [Android 10-](https://developer.android.com/tools/adb#wireless)
 
 #### Listing packages (using a cable)
 
