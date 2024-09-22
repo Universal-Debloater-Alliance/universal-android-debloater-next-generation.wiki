@@ -61,7 +61,7 @@ NB: System apps cannot truly be uninstalled without root (see the [FAQ](https://
 
 | Country | Carriers                        |
 | ------- | ------------------------------- |
-| France  | Orange, SFR, Free, Bouygues     |
+| France  | Altice/Orange, SFR, Free, Bouygues     |
 | USA     | T-Mobile, Verizon, Sprint, AT&T |
 | Germany | Telekom                         |
 | UK      | EE                              |
