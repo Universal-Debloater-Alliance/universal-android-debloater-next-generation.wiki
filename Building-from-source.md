@@ -1,4 +1,4 @@
-1. Install `clang`, as it's [required for `mold`](https://github.com/rui314/mold/issues/316). You don't need `gcc` for Rust.
+1. Install `clang`, as it's [required for `mold`](https://github.com/rui314/mold/issues/316) (no need for `gcc`)
 2. Install the [Rust](https://www.rust-lang.org/tools/install) toolchain.
 3. Install the [`mold` linker](https://github.com/rui314/mold#install).
 4. Clone this repository however you like. If you won't contribute PRs, then you should only download the contents (exclude `git` history/log).
