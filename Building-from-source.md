@@ -8,6 +8,5 @@
 cargo build --release
 ```
 ```sh
-RUSTFLAGS=-Ctarget-cpu=native
-cargo install --path .
+cargo install --path . --config 'build.rustflags="-C target-cpu=native"'
 ```
