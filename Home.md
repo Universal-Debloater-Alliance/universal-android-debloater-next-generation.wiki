@@ -13,7 +13,7 @@ In any case, you **CANNOT** hard-brick your device with this software! That's th
 - Multi-user support (e.g. apps in work profiles)
 - Export/Import your selection in `uad_exported_selection.txt`
 - Multi-device support: you can connect multiple phones at the same time
-- All your actions are logged, so you never forget what you've done
+- All your actions are [logged locally](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/FAQ/54b740d2db794b0a5b4f9295ca901944ca5def9d#where-are-the-logfiles), so you never forget what you've done
 
 NB: System apps cannot truly be uninstalled without root (see the [FAQ](https://github.com/Universal-Debloater-Alliance/universal-android-debloater/wiki/FAQ))
 
