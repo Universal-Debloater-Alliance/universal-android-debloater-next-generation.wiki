@@ -22,7 +22,7 @@
   - Install [Homebrew](https://brew.sh/)
   - Install _Android platform tools_
 
-    ```bash
+    ```sh
     brew install android-platform-tools
     ```
 
@@ -41,7 +41,7 @@
   - [Install USB drivers for your device](https://developer.android.com/studio/run/oem-usb#Drivers)
   - Check your device is detected:
 
-    ```bash
+    ```sh
      adb devices
     ```
 
@@ -52,8 +52,11 @@
 
 **NOTES:**
 
-- For Linux users, if UAD-ng doesn't run: make sure it has the necessary permissions (`stat -c%A uad-ng-linux`). It requires execution permissions.
-To add execution permissions, perform the following: `chmod +x uad-ng-linux`.
+- For Linux users, if UAD-ng doesn't run: make sure it has the necessary permissions (check `stat -c%A uad-ng-*linux`). It requires execution permissions.
+To add execution permissions, perform the following:
+```sh
+chmod +x uad-ng-*linux
+```
 - Chinese phone users may need to use the AOSP list to remove some stock
 apps because those Chinese manufacturers (especially Xiaomi and Huawei) have been
 using the name of AOSP packages for their own (modified & closed-source) apps.
