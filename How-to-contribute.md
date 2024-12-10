@@ -35,11 +35,10 @@ A package is defined like this:
 
 #### Connecting your device (using a cable)
 
-1. Download ADB from [here](https://developer.android.com/tools/adb), unzip it and open a terminal in the ADB folder
-1. Enable and go to developer options (Settings -> about -> 4 taps on build info) on your phone
-1. Enable USB debugging
-1. In the terminal you opened before type `adb devices`
-1. Now accept the pop-up on your device
+1. [Download ADB from here](https://developer.android.com/tools/releases/platform-tools#downloads), unzip it then open a terminal in the ADB folder. Alternatively, you could install it using your OS package-manager (`apt`, `winget`, `brew`, etc...) which has the benefit of being in your `PATH`.
+1. [Enable USB debugging](https://developer.android.com/tools/adb#Enabling) and connect your device to the PC (order-insensitive).
+1. In the terminal you previously opened, enter `adb devices` (This ensures the ADB server is running. If you know it is, no need for that)
+1. Now accept the pop-up on your device. If your device is old, there's no confirmation prompt, as security standards were bad in "the old days".
 
 #### Connecting your device (using Wireless ADB)
 
