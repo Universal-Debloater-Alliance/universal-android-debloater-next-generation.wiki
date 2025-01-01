@@ -9,13 +9,13 @@ In any case, you **CANNOT** hard-brick your device with this software! That's th
 
 ## Features
 
-- Uninstall/Disable and Restore/Enable system packages
-- [Incremental search](https://en.wikipedia.org/wiki/Incremental_search) for package names. [Description search](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/184) is planned
-- Export/Import your selection in `uad_exported_selection.txt`
-- Snapshot of pack states (Backup/Restore app removals): so that you can painlessly debloat a new phone, or restore your choices after an OTA update
-- Multi-user support (e.g. apps in work profiles)
-- Multi-device support: you can connect multiple phones at the same time
-- All your actions are [logged locally](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/FAQ/54b740d2db794b0a5b4f9295ca901944ca5def9d#where-are-the-logfiles), so you never forget what you've done
+- 🗑️ Uninstall/Disable and Restore/Enable system packages
+- 🔍 [Incremental search](https://en.wikipedia.org/wiki/Incremental_search) for package names. [Description search](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/184) is planned
+- 🔄 Export/Import your selection in `uad_exported_selection.txt`
+- 📷 Snapshot of pack states (Backup/Restore app removals): so that you can painlessly debloat a new phone, or restore your choices after an OTA update
+- 👥 Multi-user support (e.g. apps in work profiles)
+- 📱 Multi-device support: you can connect multiple phones at the same time
+- 📜 All your actions are [logged locally](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/FAQ/54b740d2db794b0a5b4f9295ca901944ca5def9d#where-are-the-logfiles), so you never forget what you've done
 
 NB: System apps cannot truly be uninstalled without root (see the [FAQ](https://github.com/Universal-Debloater-Alliance/universal-android-debloater/wiki/FAQ))
 
