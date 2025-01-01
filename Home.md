@@ -10,6 +10,7 @@ In any case, you **CANNOT** hard-brick your device with this software! That's th
 ## Features
 
 - Uninstall/Disable and Restore/Enable system packages
+- [Incremental search](https://en.wikipedia.org/wiki/Incremental_search) for package names. [Description search](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/184) is planned
 - Multi-user support (e.g. apps in work profiles)
 - Export/Import your selection in `uad_exported_selection.txt`
 - Multi-device support: you can connect multiple phones at the same time
