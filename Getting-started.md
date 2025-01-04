@@ -1,10 +1,8 @@
 - **Read the [FAQ](FAQ)!**
 - **Do a proper backup of your data! You can never be too careful!**
 - Enable debug-connections from the _Developer Settings_. [See here](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/How-to-contribute#extracting-packages) for how to connect via USB cable (wired) or WiFi (wireless)
-- From the settings, disconnect from any OEM accounts (when you delete an OEM
-  account package it could lock you on the lock screen because the phone can't
-  associate your identity anymore)
-- Install ADB (see the instructions by clicking on your OS below). Official source [here](https://developer.android.com/tools/releases/platform-tools#downloads). For alternative instructions, see [this XDA-article](https://www.xda-developers.com/install-adb-windows-macos-linux/#how-to-set-up-adb-on-your-computer).
+- From the Settings app (on your Android), disconnect/remove/log-out any OEM accounts (when you delete an OEM-account package, it could lock you out of your phone, because it can't associate your identity anymore)
+- Install ADB (see the instructions by clicking on your OS below). Official [download here](https://developer.android.com/tools/releases/platform-tools#downloads). For alternative instructions, see [this XDA-article](https://www.xda-developers.com/install-adb-windows-macos-linux/#how-to-set-up-adb-on-your-computer).
   <p>
   <details>
   <summary>LINUX</summary>
