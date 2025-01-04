@@ -48,7 +48,7 @@
   </details>
   </p>
 
-- Download the latest release of UAD-ng for your Operating System [here](https://github.com/Universal-Debloater-Alliance/universal-android-debloater/releases). Take the `opengl` version only if the default version (with a Vulkan backend) doesn't launch.
+- Download the latest release of UAD-ng for your Operating System [here](https://github.com/Universal-Debloater-Alliance/universal-android-debloater/releases). ~Take the `opengl` version only if the default version (with a Vulkan backend) doesn't launch.~ Newer releases are Vulkan-only, but [we'll revert that change](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/645).
 
 **NOTES:**
 
