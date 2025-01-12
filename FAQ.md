@@ -129,7 +129,7 @@ You could try a **linear-search after** a binary-search. That way, you can narro
 
 ***
 
-## Help! my phone is stuck in a bootloop
+## Help! My phone is stuck in a bootloop
 
 Common steps to perform a full reset:
 
@@ -138,3 +138,4 @@ Common steps to perform a full reset:
 3. Instantaneously (upon vibration), hold vol up key
 4. Proceed and perform a "clear data"
 
+If that doesn't work, search on your web-search-engine of choice for "recovery mode <insert device model or brand>"
