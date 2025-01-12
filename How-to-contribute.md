@@ -33,6 +33,8 @@ A package is defined like this:
 
 ### Extracting packages
 
+You can [run this script on Termux](https://gist.github.com/Rudxain/66d308f7de54facf378f37adee49b624), to copy APKs without ADB. You can also use it via ADB, but you have to `adb push` it, then run it on the Android using `adb shell'` (this is not the full command, it won't work).
+
 #### Connecting your device (using a cable)
 
 1. [Download ADB from here](https://developer.android.com/tools/releases/platform-tools#downloads), unzip it then open a terminal in the ADB folder. Alternatively, you could install it using your OS package-manager (`apt`, `winget`, `brew`, etc...) which has the benefit of being in your `PATH`.
@@ -64,8 +66,6 @@ A package is defined like this:
 1. You delete the `package:` part and copy the rest, so for example `/odm/overlay/test.apk`
 1. Now you take the APK from the device by `adb -s 192.168.1.10 pull /odm/overlay/test.apk`
 1. Finally, you have the APK file on your PC (in the folder where you opened your terminal)
-
-You can also [run this script on Termux](https://gist.github.com/Rudxain/66d308f7de54facf378f37adee49b624), to copy APKs without ADB. You can also use it via ADB, but you have to `adb push` it, then run it on the Android using `adb shell'` (this is not the full command, it won't work).
 
 ### Useful apps
 
