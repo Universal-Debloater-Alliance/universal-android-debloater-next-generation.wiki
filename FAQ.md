@@ -56,7 +56,10 @@ Before Android 6.x (Marshmallow), `pm disable <package>` or `pm disable-user --u
 
 ***
 
-## What are the ADB commands used by UAD?
+## What are the ADB commands used by UAD-NG?
+
+> [!note]
+> We recommend reading the logs, or [the actual source code](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/main/src/core/sync.rs), as this documentation can quickly become outdated.
 
 ### Android 6+
 
@@ -70,21 +73,19 @@ Enable: `pm enable <package>`
 
 ### Android 5.x (Lollipop)
 
-Uninstall: `pm hide <package>`
+Uninstall: `pm hide <package>` + `pm clear <package>`
 
 Restore: `pm unhide <package>`
 
 ### Android 4.4 (KitKat)
 
-Uninstall: `pm block <package>`
+Uninstall: `pm block <package>` + `pm clear <package>`
 
 Restore: `pm unblock <package>`
 
 ### Older
 
-Uninstall: `pm uninstall <package>`
-
-This will needs root. You can't really do anything without root on those really old devices.
+Uninstall: `pm block <package>` + `pm clear <package>`
 
 ***
 
