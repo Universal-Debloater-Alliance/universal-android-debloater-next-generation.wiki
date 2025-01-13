@@ -36,6 +36,7 @@ NB: System apps cannot truly be uninstalled without root (see the [FAQ](https://
 
 - [ ] Archos
 - [x] Asus
+- [x] [BBK](https://en.wikipedia.org/wiki/BBK_Electronics) (iQOO, OnePlus, Oppo, Realme, Vivo)
 - [ ] Blackberry
 - [x] Fairphone
 - [ ] Gionee
@@ -44,22 +45,18 @@ NB: System apps cannot truly be uninstalled without root (see the [FAQ](https://
 - [ ] HTC
 - [x] Huawei
 - [x] Infinix
-- [x] iQOO
 - [x] LG
-- [x] Lenovo
-- [x] Motorola
+- [x] [Lenovo](https://en.wikipedia.org/wiki/Lenovo)
+- [x] [Motorola](https://en.wikipedia.org/wiki/Motorola_Mobility)
 - [x] Nokia
 - [x] Nubia
 - [x] Nothing Phone
-- [x] OnePlus
-- [x] Oppo
-- [x] Realme
 - [x] Samsung
 - [x] Sony
 - [x] Tecno
 - [x] TCL
+- [ ] Toshiba
 - [x] Unihertz
-- [x] Vivo
 - [x] Wiko
 - [x] Xiaomi
 - [x] ZTE
