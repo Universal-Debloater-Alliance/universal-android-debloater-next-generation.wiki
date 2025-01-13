@@ -7,6 +7,9 @@ Packages are as well documented as possible to provide a better understanding of
 
 In any case, you **CANNOT** hard-brick your device with this software! That's the main point, right?
 
+To get started, please read the _[FAQ](FAQ)_ and the _[Getting started](Getting-started) page_.
+
+
 ## Features
 
 - 🗑️ Uninstall/Disable and Restore/Enable system packages
@@ -29,7 +32,7 @@ NB: System apps cannot truly be uninstalled without root (see the [FAQ](https://
 - Mobile carriers
 - Qualcomm / Mediatek / Miscellaneous
 
-## Manufacturers debloat lists
+### Manufacturers debloat lists
 
 - [ ] Archos
 - [x] Asus
@@ -61,7 +64,7 @@ NB: System apps cannot truly be uninstalled without root (see the [FAQ](https://
 - [x] Xiaomi
 - [x] ZTE
 
-## Mobile carriers debloat lists
+### Mobile carriers debloat lists
 
 | Country | Carriers                        |
 | ------- | ------------------------------- |
@@ -71,9 +74,8 @@ NB: System apps cannot truly be uninstalled without root (see the [FAQ](https://
 | UK      | EE                              |
 | Italy   | TIM, Vodafone                   |
 
-To get started, please read the _[FAQ](FAQ)_ and the _[Getting started](Getting-started) page_.
 
-Worth reading:
+## Worth reading
 
 - [An Analysis of Pre-installed Android Software](https://www.researchgate.net/publication/332932516_An_Analysis_of_Pre-installed_Android_Software)
 - [Android Mobile OS Snooping By Samsung, Xiaomi, Huawei and Realme Handsets](https://www.scss.tcd.ie/Doug.Leith/Android_privacy_report.pdf)
