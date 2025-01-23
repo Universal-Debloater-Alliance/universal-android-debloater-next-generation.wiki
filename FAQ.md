@@ -45,8 +45,8 @@ Without the right to mount `/system` as read-write, it is thus impossible to del
 
 ## So what is the point if you can't delete packages from `/system`?
 
-The good thing is you can prevent any package to be loaded in memory. That's the trick. Even after a reboot, these process will not be waken up.
-This software clears all the system bloat in `/data` and freezes these packages by *uninstalling* them for all the users. That means for the current user (`id=0`) and for any other user's profile.
+The good thing is you can prevent any package to be loaded in memory. That's the trick. Even after a reboot, those processes will not be waken up.
+This software clears all the system bloat in `/data` and freezes these packages by *uninstalling* them for all the users. That means for the main user (`id=0`) and for any other user's profile.
 
 ***
 
