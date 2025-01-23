@@ -20,10 +20,12 @@ UAD write logs to the user’s cache directory ([see more](https://docs.rs/dirs/
 
 It's actually not possible.
 
-All system apps are installed on the `/system` partition by the device manufacturer. This partition is read-only, and only the manufacturer has the right to write to it through OTA updates, unless you OEM-unlock your device, which allows you to unlock the bootloader.
+All system apps are installed on the `/system` partition by the device manufacturer. This partition is read-only, and only the manufacturer has the right to write to it through updates (OTA and/or wired), unless you OEM-unlock your device, which then allows you to unlock the bootloader.
 
 > [!tip]
 > You don't _need_ `root`, as `fastboot` mode (with unlocked bootloader) allows you to edit the entire file-system, or even format the storage with a different file-system.
+>
+> Be warned: unlocking the bootloader **will factory-reset**. Android does this for security reasons.
 >
 > `root` is just convenient, because it gives you runtime privileges, at the cost of being very unsafe!
 
@@ -49,6 +51,26 @@ The good thing is you can prevent any package to be loaded in memory. That's the
 This software clears all the system bloat in `/data` and freezes these packages by *uninstalling* them for all the users. That means for the main user (`id=0`) and for any other user's profile.
 
 ***
+
+## What's the difference between disabling and uninstalling?
+
+- Disable:
+  - The app can be easily re-enabled by the system (and you, via Settings app).
+  - Can silently fail, causing the app to be immediately restored.
+  - Safest: minimal stability impact.
+  - Hidden from app drawer only. Can still be seen by Settings and 3rd-party apps that request [`QUERY_ALL_PACKAGES`](https://developer.android.com/reference/android/Manifest.permission#QUERY_ALL_PACKAGES).
+  - `UAD*` implicitly `clear`s the app data for you.
+- Uninstall:
+  - The app can only be restored by a few privileged system components. [Don't be confident](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/632).
+  - Unsafe: More likely to trigger instability. Some dependent apps may not realize their dependency doesn't exist, and continue trying to wake the non-existent app (see [#670](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/670)). This can drain battery faster.
+  - Mostly hidden: The app seems to no longer exist, but can still be listed using official Android APIs (yes, 3rd-party apps can see this)
+  - (Typically) a single command: No need to `clear`, as Android does it on its own.
+  - More likely to uninstall the updated APK of a pre-installed app.
+
+
+If you're debloating anything other than `Recommended`, you should disable rather than uninstall, as uninstalling is known to cause system stability issues.
+
+If disabling fails try uninstalling, and vice-versa. Both seem to consistently fail on some packs (this is device-specific).
 
 ## Why is the *disable mode setting* not available for my device?
 
