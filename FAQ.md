@@ -157,7 +157,7 @@ Common steps to perform a full reset:
 
 1. Hold power and vol-down keys
 2. Wait for vibration
-3. Instantaneously (upon vibration), hold vol up key
+3. Immediately (upon vibration), hold vol up key
 4. Proceed and perform a "clear data"
 
-If that doesn't work, search on your web-search-engine of choice for "recovery mode <insert device model or brand>"
+If that doesn't work, search on your web-search-engine of choice for "recovery mode <insert your device model or brand>"
