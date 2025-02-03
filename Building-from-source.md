@@ -17,4 +17,9 @@ cargo build --release
 cargo install --path . --config 'build.rustflags="-C target-cpu=native"'
 ```
 
-To update, repeat from step 4. Git is recommended if you want to update frequently
+To update, repeat from step-4. Git is recommended if you want to update frequently
+
+If you're a Nix user, start from step-4, and only do step-6 after running:
+```sh
+nix develop
+```
