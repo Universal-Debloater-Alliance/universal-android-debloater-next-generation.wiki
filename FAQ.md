@@ -14,6 +14,18 @@ UAD write logs to the user’s cache directory ([see more](https://docs.rs/dirs/
 > [!tip]
 > You can easily locate the logfiles from UAD-ng by pressing the `Locate the logfiles` button in the `About` section.
 
+> [!note]
+> The disadvantage of log-files is that they don't include crash data. If you want more information about a crash, you should run UAD-NG from a terminal
+
+***
+
+## UAD-NG doesn't open
+
+There are many reasons why this might happen.
+
+0. Ensure the file is executable: On Windows, the anti-malware program may prevent you from running the app. On Unix (Linux and Mac), you should ensure proper permissions are set (if you followed the installation instructions correctly, don't worry about this)
+1. Check the logs: if there are logs, then it's likely the GUI didn't render properly, or the window couldn't even open. This might be a problem with Iced, `wgpu`, or Vulkan. You should try setting the `WGPU_BACKEND` environment-variable to `gl` before opening UADNG, which is more likely to be compatible with your hardware, as it uses `tiny_skia` instead of the (faster) Vulkan.
+
 ***
 
 ## How is it possible to delete a system package without `root` permission?
