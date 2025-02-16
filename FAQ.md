@@ -37,12 +37,6 @@ FYI, performing a factory-reset from recovery is simply doing a wipe of `/data` 
 
 Without the right to mount `/system` as read-write, it is thus impossible to delete system packages from the phone. The only thing you can do is delete its cache and all the related user data. In the end, this method doesn't save significant storage space (unless you also uninstall the updates).
 
-> [!important]
-> Disabling/Uninstalling a pack **does not uninstall its updated version**.
-> This is a limitation of ADB, there's nothing we can do, unfortunately.
->
-> However, if you're lucky, your device might actually uninstall the updates for you
-
 ***
 
 ## So what is the point if you can't delete packages from `/system`?
@@ -58,15 +52,15 @@ This software clears all the system bloat in `/data` and freezes these packages 
   - The app can be easily re-enabled by the system (and you, via Settings app).
   - Can silently fail, causing the app to be immediately restored.
   - Safest: minimal stability impact.
+  - Preserves updates, so you'll have to uninstall them manually
   - Hidden from app drawer only. Can still be seen by Settings and 3rd-party apps that request [`QUERY_ALL_PACKAGES`](https://developer.android.com/reference/android/Manifest.permission#QUERY_ALL_PACKAGES).
   - `UAD*` implicitly `clear`s the app data for you.
 - Uninstall:
   - The app can only be restored by a few privileged system components. [Don't be confident](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/632).
   - Unsafe: More likely to trigger instability. Some dependent apps may not realize their dependency doesn't exist, and continue trying to wake the non-existent app (see [#670](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/670)). This can drain battery faster.
+  - Likely to uninstall the updated APK of the selected app. [More info here](https://stackoverflow.com/a/67883752)
   - Mostly hidden: The app seems to no longer exist, but can still be listed using official Android APIs (yes, 3rd-party apps can see this)
   - (Typically) a single command: No need to `clear`, as Android does it on its own.
-  - More likely to uninstall the updated APK of a pre-installed app.
-
 
 If you're debloating anything other than `Recommended`, you should disable rather than uninstall, as uninstalling is known to cause system stability issues.
 
