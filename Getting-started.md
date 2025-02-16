@@ -45,15 +45,15 @@
   </details>
   </p>
 
-- Download the latest release of UAD-ng for your Operating System [here](https://github.com/Universal-Debloater-Alliance/universal-android-debloater/releases). ~Take the `opengl` version only if the default version (with a Vulkan backend) doesn't launch.~ Newer releases are Vulkan-only, but [we'll revert that change](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/645).
+- Download the latest release of UAD-ng for your Operating System [here](https://github.com/Universal-Debloater-Alliance/universal-android-debloater/releases).
 
 **NOTES:**
-
 - For Linux users, if UAD-ng doesn't run: make sure it has the necessary permissions (check `stat -c%A uad-ng-*linux`). It requires execution permissions.
 To add execution permissions, perform the following:
 ```sh
 chmod +x uad-ng-*linux
 ```
+- If there are problems when opening the app, [read the FAQ](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/FAQ#uad-ng-doesnt-open)
 - Chinese phone users may need to use the AOSP list to remove some stock
 apps because those Chinese manufacturers (especially Xiaomi and Huawei) have been
 using the name of AOSP packages for their own (modified & closed-source) apps.
