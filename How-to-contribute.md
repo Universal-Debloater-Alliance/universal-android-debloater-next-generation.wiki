@@ -70,6 +70,7 @@ You can [run this script on Termux](https://gist.github.com/Rudxain/66d308f7de54
 ### Useful apps
 
 - [SD Maid Apps checker feature](https://play.google.com/store/apps/details?id=eu.thedarken.sdm) can be useful to find info about the packages.
+- [LibChecker](https://github.com/LibChecker/LibChecker), to see: libraries, services, broadcast listeners, etc...
 - [Stanley app](https://f-droid.org/en/packages/fr.xgouchet.packageexplorer/) or [Apps_packages_info](https://f-droid.org/en/packages/com.oF2pks.applicationsinfo/) on F-droid are also handy.
 - [Logcat Reader](https://f-droid.org/en/packages/com.dp.logcatapp/) to easily access device logs
 
