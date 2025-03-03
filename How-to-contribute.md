@@ -69,10 +69,9 @@ You can [run this script on Termux](https://gist.github.com/Rudxain/66d308f7de54
 
 ### Useful apps
 
-- [SD Maid Apps checker feature](https://play.google.com/store/apps/details?id=eu.thedarken.sdm) can be useful to find info about the packages.
-- [App-Manager](https://github.com/MuntashirAkon/AppManager)
-- [Stanley app](https://f-droid.org/en/packages/fr.xgouchet.packageexplorer/) or [Apps_packages_info](https://f-droid.org/en/packages/com.oF2pks.applicationsinfo/) on F-droid are also handy.
-- [Logcat Reader](https://f-droid.org/en/packages/com.dp.logcatapp/) to easily access device logs
+- [SD Maid](https://github.com/d4rken-org/sdmaid) "Apps checker" feature can be useful to find info about the packages. See also [SDM2](https://github.com/d4rken-org/sdmaid-se).
+- [App-Manager](https://github.com/MuntashirAkon/AppManager) or [Apps_packages_info](https://f-droid.org/en/packages/com.oF2pks.applicationsinfo)
+- [Logcat Reader](https://f-droid.org/en/packages/com.dp.logcatapp) or [LogFox](https://f-droid.org/en/packages/com.f0x1d.logfox)
 
 ### Useful online services
 
