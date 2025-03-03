@@ -69,9 +69,9 @@ You can [run this script on Termux](https://gist.github.com/Rudxain/66d308f7de54
 
 ### Useful apps
 
-- [SD Maid](https://github.com/d4rken-org/sdmaid) "Apps checker" feature can be useful to find info about the packages. See also [SDM2](https://github.com/d4rken-org/sdmaid-se).
-- [App-Manager](https://github.com/MuntashirAkon/AppManager)
-- [`logcat` reader](https://github.com/darshanparajuli/LogcatReader) or [LogFox](https://f-droid.org/en/packages/com.f0x1d.logfox)
+- [SD Maid v2](https://github.com/d4rken-org/sdmaid-se) "Apps checker" feature can be useful to find info about the packages
+- [App-Manager](https://github.com/MuntashirAkon/AppManager), can also list many details about apps
+- [`logcat` reader](https://github.com/darshanparajuli/LogcatReader) or [LogFox](https://f-droid.org/en/packages/com.f0x1d.logfox), to see parsed system logs
 
 ### Useful online services
 
