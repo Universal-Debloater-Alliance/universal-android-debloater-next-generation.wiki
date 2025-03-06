@@ -1,7 +1,7 @@
 - `Recommended` -- Any package that's safe to uninstall ([this will change](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/583)), and/or apps available through whatever app-store is built-in (G Play, Samsung Galaxy Store, etc...). Despite being "safe to remove", you should review them anyways, as different people have different needs and preferences.
 - `Advanced` -- Breaks obscure or minor parts of functionality, or apps that aren't easily enabled/installed through Settings/Google Play. This category is also used for apps that are useful (default keyboard/gallery/launcher/music app.) but that can easily be replaced by a better alternative. This removal-type [might be merged with `Expert` in the future](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/583#issuecomment-2291902585).
 - `Expert` -- Breaks widespread and/or important functionality, but nothing important to the basic operation of the operating system. Removing an `Expert` package *should not* bootloop the device (unless mentioned in the description) but we can't guarantee it 100%.
-- `Unsafe` -- Can break vital parts of the operating system. Removing an `Unsafe` package have an extremely high risk of bootlooping your device.
+- `Unsafe` -- Can break vital parts of the operating system. Removing an `Unsafe` package have an extremely high risk of boot-looping your device.
 
 ## Where are the logfiles?
 
@@ -12,7 +12,7 @@ UAD write logs to the user’s cache directory ([see more](https://docs.rs/dirs/
 - **MacOS**: `$HOME/Library/Caches/uad` (e.g: `/Users/alice/Library/Caches/uad/`)
 
 > [!tip]
-> You can easily locate the logfiles from UAD-ng by pressing the `Locate the logfiles` button in the `About` section.
+> You can easily locate the log-files from UAD-ng by pressing the `Locate the logfiles` button in the `About` section.
 
 > [!note]
 > The disadvantage of log-files is that they don't include crash data. If you want more information about a crash, you should run UAD-NG from a terminal
@@ -27,6 +27,15 @@ There are many reasons why this might happen.
 1. Check the logs: if there are logs, then it's likely the GUI didn't render properly, or the window couldn't even open. This might be a problem with Iced, `wgpu`, or Vulkan. You should try setting the `WGPU_BACKEND` environment-variable to `gl` before opening UADNG, which is more likely to be compatible with your hardware, as it uses `tiny_skia` instead of the (faster) Vulkan.
 
 [See also](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/813)
+
+***
+
+## Why should I use this instead of other debloaters?
+
+Comparison:
+- UAD (legacy): UAD-NG has a better package-list, bug-fixes, features, cleaner code, better documented code, etc... The only inconvenience is that newer versions use Vulkan by default, but can be configured.
+- [Canta](https://github.com/samolego/Canta) & [AppMan](https://github.com/MuntashirAkon/AppManager): Self-debloating is more likely to require factory-resets; because if removing an app makes the system unresponsive, you won't be able to go back to a working state (unless the removal is temporal and requires explicit input to become persistent, similar to GUIs that change screen resolution). You need an external device to recover without resetting.
+
 
 ***
 
