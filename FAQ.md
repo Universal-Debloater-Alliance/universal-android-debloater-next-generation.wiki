@@ -33,9 +33,13 @@ There are many reasons why this might happen.
 ## Why should I use this instead of other debloaters?
 
 Comparison:
-- UAD (legacy): UAD-NG has a better package-list, bug-fixes, features, cleaner code, better documented code, etc... The only inconvenience is that newer versions use Vulkan by default, but can be configured.
-- [Canta](https://github.com/samolego/Canta) & [AppMan](https://github.com/MuntashirAkon/AppManager): Self-debloating is more likely to require factory-resets; because if removing an app makes the system unresponsive, you won't be able to go back to a working state (unless the removal is temporal and requires explicit input to become persistent, similar to GUIs that change screen resolution). You need an external device to recover without resetting.
-
+- UAD (legacy)
+  - UAD-NG has a better package-list, bug-fixes, features, cleaner code, better documented code, etc...
+  - The only inconvenience is that newer versions of NG use Vulkan by default, but can be configured.
+- [Canta](https://github.com/samolego/Canta) & [AppMan](https://github.com/MuntashirAkon/AppManager)
+  - Self-debloating is more likely to require factory-resets; because if removing an app makes the system unresponsive, you won't be able to go back to a working state (unless the removal is temporal and requires explicit input to become persistent, similar to GUIs that change screen resolution). You need an external device to recover without resetting.
+  - UAD-NG allows you to apply snapshots to multiple Androids, without installing anything on them. This allows you "centralize" debloating from one PC, which saves storage.
+  - You should be aware that granting "debug access" to a PC from an Android is essentially granting that privilege to **all programs running on the PC**. So if you suspect there's malware on your PC, then **never connect** your Android to that PC! (not even for USB file-transfer!).
 
 ***
 
