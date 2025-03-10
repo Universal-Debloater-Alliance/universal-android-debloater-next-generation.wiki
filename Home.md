@@ -21,7 +21,7 @@ To get started, please read the _[FAQ](FAQ)_ and the _[Getting started](Getting-
 - ⏳ Wide version range support, [all the way back to Android 4](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/FAQ/97b0f73943e063c16d01483169924de839fd5fe7#what-are-the-adb-commands-used-by-uad-ng)!
 - 📜 All your actions are [logged locally](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/FAQ/54b740d2db794b0a5b4f9295ca901944ca5def9d#where-are-the-logfiles), so you never forget what you've done
 - 🎨 Themes!: 2 🌙 dark and 1 ☀️ light.
-- 🖥️ OS theme sync... with [many bugs that will be fixed in the next release](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/pull/702). If you're a **GNOME** user, please [read this](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/pull/788#issuecomment-2581506644), and [complain here](https://gitlab.gnome.org/GNOME/gnome-control-center/-/issues/1948).
+- 🖥️ OS theme sync. If you're a **GNOME** user, please [read this](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/pull/788#issuecomment-2581506644), and [complain here](https://gitlab.gnome.org/GNOME/gnome-control-center/-/issues/1948).
 
 NB: System apps cannot truly be uninstalled without root (see the [FAQ](https://github.com/Universal-Debloater-Alliance/universal-android-debloater/wiki/FAQ))
 
