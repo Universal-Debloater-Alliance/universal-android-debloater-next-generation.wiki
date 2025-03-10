@@ -23,7 +23,7 @@ To get started, please read the _[FAQ](FAQ)_ and the _[Getting started](Getting-
 - 🎨 Themes!: 2 🌙 dark and 1 ☀️ light.
 - 🖥️ OS theme sync. If you're a **GNOME** user, please [read this](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/pull/788#issuecomment-2581506644), and [complain here](https://gitlab.gnome.org/GNOME/gnome-control-center/-/issues/1948).
 
-NB: System apps cannot truly be uninstalled without root (see the [FAQ](https://github.com/Universal-Debloater-Alliance/universal-android-debloater/wiki/FAQ))
+NB: [System apps cannot truly be uninstalled without root](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/FAQ#how-is-it-possible-to-delete-a-system-package-without-root-permission)
 
 ## Universal Debloat Lists
 
