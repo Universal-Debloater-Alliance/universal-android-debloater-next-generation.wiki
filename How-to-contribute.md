@@ -2,7 +2,7 @@ There is a lot of packages descriptions to improve. Some can be slightly incorre
 
 You can also add new packages :
 
-1) All non documented packages can be displayed by selecting the **unlisted** filter.
+1) All non-documented packages can be displayed by selecting the **unlisted** filter.
 
 2) Try to document each new package and [create a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) (please [read this](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/main/CONTRIBUTING.md) first) or [create an issue](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/new/choose).
 
@@ -33,7 +33,9 @@ A package is defined like this:
 
 ### Extracting packages
 
-You can [run this script on Termux](https://gist.github.com/Rudxain/66d308f7de54facf378f37adee49b624), to copy APKs without ADB. You can also use it via ADB, but you have to `adb push` it, then run it on the Android using `adb shell` (this is not the full command, it won't work).
+We're considering (not confirmed) to add a feature (to UAD-NG) to fetch (`pull`) packages easily. In the meantime, you can use [this tool made by a user](https://github.com/ScharadaValcta/provide-apk-to-uad_ng) (thanks!).
+
+You can also [run this script on Termux](https://gist.github.com/Rudxain/66d308f7de54facf378f37adee49b624), to copy APKs without ADB. You can also use it via ADB, but you have to `adb push` it, then run it on the Android using `adb shell` (this is not the full command, it won't work).
 
 #### Connecting your device (using a cable)
 
