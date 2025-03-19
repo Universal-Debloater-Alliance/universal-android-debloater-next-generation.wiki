@@ -1,6 +1,6 @@
 # FAQ
 
-## How are recommendations chosen?
+## How are removals chosen?
 
 - `Recommended` -- Any package that's safe to uninstall ([this will change](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/583)), and/or apps available through whatever app-store is built-in (G Play, Samsung Galaxy Store, etc...). Despite being "safe to remove", you should review them anyways, as different people have different needs and preferences.
 - `Advanced` -- Breaks obscure or minor parts of functionality, or apps that aren't easily enabled/installed through Settings/Google Play. This category is also used for apps that are useful (default keyboard/gallery/launcher/music app.) but that can easily be replaced by a better alternative. This removal-type [might be merged with `Expert` in the future](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/583#issuecomment-2291902585).
