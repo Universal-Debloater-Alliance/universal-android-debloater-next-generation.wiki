@@ -49,9 +49,9 @@ Comparison:
 
 ## How is it possible to delete a system package without `root` permission?
 
-It's actually not possible.
+TLDR: It's actually not possible.
 
-All system apps are installed on the `/system` partition by the device manufacturer. This partition is read-only, and only the manufacturer has the right to write to it through updates (OTA and/or wired), unless you OEM-unlock your device, which then allows you to unlock the bootloader.
+All pre-installed APKs are in the `/system` partition, by the device manufacturer (OEM). This partition is read-only, and only the manufacturer has the right to write to it through updates (OTA and/or wired), unless you OEM-unlock your device, which then allows you to unlock the bootloader.
 
 > [!tip]
 > You don't _need_ `root`, as `fastboot` mode (with unlocked bootloader) allows you to edit the entire file-system, or even format the storage with a different file-system.
@@ -60,13 +60,13 @@ All system apps are installed on the `/system` partition by the device manufactu
 >
 > `root` is just convenient, because it gives you runtime privileges, at the cost of being very unsafe!
 
-System apps also use another partition: the `/data` partition (also called user-space). All the users' data and cache are stored in this partition. It basically stores all the modifications you have done in the device. All the apps you install are fully stored in there, including updated system apps.
+System apps also use another partition: the `/data` partition (also called user-space). All the users' data and cache are stored in this partition. It basically stores all the modifications you have done in the device. All the apps you install are fully stored in there, including updated system APKs.
 FYI, performing a factory-reset from recovery is simply doing a wipe of `/data` and a wipe of `/cache`.
 
 > [!note]
 > You understood right. A factory reset will restore all the debloated packages!
 
-Without the right to mount `/system` as read-write, it is thus impossible to delete system packages from the phone. The only thing you can do is delete its cache and all the related user data. In the end, this method doesn't save significant storage space (unless you also uninstall the updates).
+Without the right to mount `/system` as read-write, it is thus impossible to completely delete system packages from the phone. The only thing you can do is delete its cache and all the related user data. In the end, this method doesn't save significant storage space (unless you also uninstall the updates).
 
 ***
 
