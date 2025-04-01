@@ -23,3 +23,5 @@ If you're a Nix user, start from step-4, and only do step-6 after running:
 ```sh
 nix develop
 ```
+
+[See also](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/432#issuecomment-2081324499)
