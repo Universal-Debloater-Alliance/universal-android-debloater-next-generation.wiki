@@ -95,7 +95,7 @@ This software clears all the system bloat in `/data` and freezes these packages 
 
 If you're debloating anything other than `Recommended`, you should disable rather than uninstall, as uninstalling is known to cause system stability issues.
 
-If disabling fails try uninstalling, and vice-versa. Both seem to consistently fail on some packs (this is device-specific).
+If disabling fails try uninstalling, and vice-versa (see [#632](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/632)). Both seem to consistently fail on some packs (this is device-specific).
 
 ## Why is the *disable mode setting* not available for my device?
 
