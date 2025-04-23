@@ -38,7 +38,7 @@ A package is defined like this:
 > 
 > You can also [run this script on Termux](https://gist.github.com/Rudxain/66d308f7de54facf378f37adee49b624), to copy APKs without ADB. You can also use it via ADB, but you have to `adb push` it, then run it on the Android using `adb shell` (this is not the full command, it won't work).
 
-It is assumed that you've already [connected your device](Getting-started)
+It is assumed that you've already [connected your device](Getting-started) to ADB (no need for `UAD*`)
 
 > [!note]
 > If there are multiple devices connected simultaneously, you must insert `-s [IP address or serial ID]` after `adb` (like this `adb -s my_phone shell`), to disambiguate which one you want to select.
