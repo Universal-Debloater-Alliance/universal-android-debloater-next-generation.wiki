@@ -1,6 +1,6 @@
 There is a lot of packages descriptions to improve. Some can be slightly incorrect and some are nearly nonexistent. You know what you have to do! :)
 
-You can also add new packages :
+You can also add new packages:
 
 1) All non-documented packages can be displayed by selecting the **unlisted** filter.
 
@@ -49,6 +49,11 @@ It is assumed that you've already [connected your device](Getting-started) to AD
 1. Delete the `package:` part and copy the rest, so for example `/odm/overlay/test.apk`
 1. Now you take the APK from the device by `adb pull /odm/overlay/test.apk`
 1. Finally, you have the APK file on your PC (in the folder where you opened your terminal)
+
+For more info about the PM of your Android device (there are different versions), run:
+```sh
+adb shell pm help
+```
 
 ### Useful apps
 
