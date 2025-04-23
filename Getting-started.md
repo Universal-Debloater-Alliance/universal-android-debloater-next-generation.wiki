@@ -5,7 +5,7 @@
     - [11 or later](https://developer.android.com/tools/adb#wireless-android11-command-line)
     - [10 or older](https://developer.android.com/tools/adb#wireless)
 -  **Install ADB:**
-    - 🐧 Linux: Install Android Platform Tools (either `android-tools` or `adb`) with your package-manager of choice (`apt`, `pacman`, `dnf`, `nix`, etc...)
+    - 🐧 Linux: Install Android Platform Tools (either `android-tools` or `adb`) with your package-manager of choice (`apt`, `pacman`, `dnf`, etc...)
     - 💻 MacOS
         1. [Install Homebrew](https://brew.sh/)
         2. Run this command:
