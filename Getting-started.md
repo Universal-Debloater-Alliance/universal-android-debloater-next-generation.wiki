@@ -1,61 +1,36 @@
-- **Read the [FAQ](FAQ)!**
-- **Do a proper backup of your data! You can never be too careful!**
-- Enable debug-connections from the _Developer Settings_. [See here](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/How-to-contribute#extracting-packages) for how to connect via USB cable (wired) or WiFi (wireless). `UAD*` already runs `adb devices`, so you can skip that.
-- From the Settings app (on your Android), disconnect/remove/log-out any OEM accounts (when you delete an OEM-account package, it could lock you out of your phone, because it can't associate your identity anymore)
-- Install ADB (see the instructions by clicking on your OS below). Official [download here](https://developer.android.com/tools/releases/platform-tools#downloads). For alternative instructions, see [this XDA-article](https://www.xda-developers.com/install-adb-windows-macos-linux/#how-to-set-up-adb-on-your-computer).
-  <p>
-  <details>
-  <summary>LINUX</summary>
-
-  - Install the Android Platform Tools (either `android-tools` or `adb`) with your package manager of choice.
-  
-  </details>
-  </p>
-
-  <p>
-  <details>
-  <summary>MAC OS</summary>
-
-  - Install [Homebrew](https://brew.sh/)
-  - Install _Android platform tools_
-
-    ```sh
-    brew install android-platform-tools
-    ```
-
-  </details>
-  </p>
-
-  <p>
-  <details>
-  <summary>WINDOWS</summary>
-
-  - Download [android platform tools](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
-    and unzip it somewhere.
-  - [Add the android platform tools to your PATH](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)
-    **OR** make sure to launch UAD-ng from the same directory.
-
-  - [Install USB drivers for your device](https://developer.android.com/studio/run/oem-usb#Drivers)
-  - Check your device is detected:
-
-    ```sh
-     adb devices
-    ```
-
-  </details>
-  </p>
-
-- Download the latest release of UAD-ng for your Operating System [here](https://github.com/Universal-Debloater-Alliance/universal-android-debloater/releases).
+- ℹ️ **Read the [FAQ](FAQ)!**
+- 💾 **Do a proper backup of your data! You can never be too careful!**
+- ⚙️ From the Settings app (on your Android), you should disconnect/remove/log-out any OEM accounts (when you delete an OEM-account package, it could lock you out of your phone, because it can't associate your identity anymore)
+- [Allow **USB debug**](https://developer.android.com/tools/adb#Enabling). `UAD*` already runs `adb devices`, so you can skip that. You can connect **wirelessly** by running some `adb` commands; click on the relevant Android version:
+    - [11 or later](https://developer.android.com/tools/adb#wireless-android11-command-line)
+    - [10 or older](https://developer.android.com/tools/adb#wireless)
+-  **Install ADB:**
+    - 🐧 Linux: Install Android Platform Tools (either `android-tools` or `adb`) with your package-manager of choice (`apt`, `pacman`, `dnf`, `nix`, etc...)
+    - 💻 MacOS
+        1. Install [Homebrew](https://brew.sh/)
+        2. Run this command:
+        ```sh
+        brew install android-platform-tools
+        ```
+    - 🪟 Windows
+        1. [Install WinGet](https://github.com/microsoft/winget-cli)
+        2. Run this command:
+        ```ps1
+        winget install --id Google.PlatformTools
+        ```
+        3. [Install USB drivers for your device](https://developer.android.com/studio/run/oem-usb#Drivers)
+    - Manually. It'll never auto-update, and you won't get [shell-completions](https://en.wikipedia.org/wiki/Command-line_completion). Steps:
+        1. [Download](https://developer.android.com/tools/releases/platform-tools#downloads))
+        2. Make it available. You can either:
+            - Add the installation-directory to your `PATH` environment-variable (convenient)
+            - Move UAD-ng to the installation-folder (lazy)
+- [Download UAD-ng here](https://github.com/Universal-Debloater-Alliance/universal-android-debloater/releases/latest).
 
 **NOTES:**
-- For Linux users, if UAD-ng doesn't run: make sure it has the necessary permissions (check `stat -c%A uad-ng-*linux`). It requires execution permissions.
-To add execution permissions, perform the following:
+- For Linux & Mac users, if UAD-ng doesn't run, ensure it has e**x**ecution permission:
 ```sh
-chmod +x uad-ng-*linux
+chmod +x uad-ng-*
 ```
-- If there are problems when opening the app, [read the FAQ](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/FAQ#uad-ng-doesnt-open)
-- Chinese phone users may need to use the AOSP list to remove some stock
-apps because those Chinese manufacturers (especially Xiaomi and Huawei) have been
-using the name of AOSP packages for their own (modified & closed-source) apps.
-- You will have to run this software whenever your OEM pushes
-an update to your phone as some _uninstalled_ system apps could be reinstalled.
+- Chinese phone users may need to use the AOSP list (instead of "OEM") to remove some stock apps,
+because those Chinese manufacturers (especially Xiaomi and Huawei) have been using the IDs of AOSP packages for their own (modified & closed-source) apps.
+- You might have to run this software whenever you install an OEM system-update to your phone, as some _uninstalled_ apps could be reinstalled.
