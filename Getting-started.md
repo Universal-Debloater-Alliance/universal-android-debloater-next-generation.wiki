@@ -20,7 +20,7 @@
         ```
         3. [Install USB drivers for your device](https://developer.android.com/studio/run/oem-usb#Drivers)
     - Manually. It'll never auto-update, and you won't get [shell-completions](https://en.wikipedia.org/wiki/Command-line_completion). Steps:
-        1. [Download](https://developer.android.com/tools/releases/platform-tools#downloads))
+        1. [Download](https://developer.android.com/tools/releases/platform-tools#downloads)
         2. Make it available. You can either:
             - Add the installation-directory to your `PATH` environment-variable (convenient)
             - Move UAD-ng to the installation-folder (lazy)
