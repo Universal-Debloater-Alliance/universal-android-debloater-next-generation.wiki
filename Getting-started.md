@@ -5,7 +5,7 @@
     - [11 or later](https://developer.android.com/tools/adb#wireless-android11-command-line)
     - [10 or older](https://developer.android.com/tools/adb#wireless)
 -  **Install ADB:**
-    - 🐧 Linux: Install Android Platform Tools (either `android-tools` or `adb`) with your package-manager of choice (`apt`, `pacman`, `dnf`, etc...)
+    - 🐧 Linux: Install Android Platform Tools (either [`android-tools`](https://repology.org/project/android-tools/packages) or [`adb`](https://repology.org/project/adb/packages)) with your package-manager of choice
     - 💻 MacOS
         1. [Install Homebrew](https://brew.sh/)
         2. Run this command:
@@ -13,7 +13,7 @@
         brew install android-platform-tools
         ```
     - 🪟 Windows
-        1. [Install WinGet](https://github.com/microsoft/winget-cli)
+        1. [Install WinGet](/microsoft/winget-cli) (alternatively, you can use [Scoop](/ScoopInstaller/Scoop) or [Choco](/chocolatey/choco), but the pack name is different)
         2. Run this command:
         ```ps1
         winget install --id Google.PlatformTools
