@@ -38,36 +38,16 @@ A package is defined like this:
 > 
 > You can also [run this script on Termux](https://gist.github.com/Rudxain/66d308f7de54facf378f37adee49b624), to copy APKs without ADB. You can also use it via ADB, but you have to `adb push` it, then run it on the Android using `adb shell` (this is not the full command, it won't work).
 
-#### Connecting your device (using a cable)
+It is assumed that you've already [connected your device](Getting-started)
 
-1. [Download ADB from here](https://developer.android.com/tools/releases/platform-tools#downloads), unzip it then open a terminal in the ADB folder. Alternatively, you could install it using your OS package-manager (`apt`, `winget`, `brew`, etc...) which has the benefit of being in your `PATH`.
-1. [Enable USB debugging](https://developer.android.com/tools/adb#Enabling) and connect your device to the PC (order-insensitive).
-1. In the terminal you previously opened, enter `adb devices` (This ensures the ADB server is running. If you know it is, no need for that)
-1. Now accept the pop-up on your device. If your device is old, there's no confirmation prompt, as security standards were bad in "the old days".
+> [!note]
+> If there are multiple devices connected simultaneously, you must insert `-s [IP address or serial ID]` after `adb` (like this `adb -s my_phone shell`), to disambiguate which one you want to select.
 
-#### Connecting your device (using Wireless ADB)
-
-- [Android 11+](https://developer.android.com/tools/adb#wireless-android11-command-line)
-- [Android 10-](https://developer.android.com/tools/adb#wireless)
-
-#### Listing packages (using a cable)
-
-1. To list all the packages on the phone type `adb shell pm list packages`
-1. Let's say there's a package you need to extract, type `adb shell pm path com.test`
+1. To list all the packages on the device, run `adb shell pm list packages`
+1. Let's say there's a package you need to extract, run `adb shell pm path com.test`
 1. You'll get something like `package:/odm/overlay/test.apk`
-1. You delete the `package:` part and copy the rest, so for example `/odm/overlay/test.apk`
+1. Delete the `package:` part and copy the rest, so for example `/odm/overlay/test.apk`
 1. Now you take the APK from the device by `adb pull /odm/overlay/test.apk`
-1. Finally, you have the APK file on your PC (in the folder where you opened your terminal)
-
-#### Listing packages (using Wireless ADB)
-
-**Note:** if you only connected to one device there's no need to keep using `-s [IP address]`
-
-1. To list all the packages on the phone type `adb -s 192.168.1.10 shell pm list packages`
-1. Let's say there's a package you need to extract, type `adb -s 192.168.1.10 shell pm path com.test`
-1. You'll get something like `package:/odm/overlay/test.apk`
-1. You delete the `package:` part and copy the rest, so for example `/odm/overlay/test.apk`
-1. Now you take the APK from the device by `adb -s 192.168.1.10 pull /odm/overlay/test.apk`
 1. Finally, you have the APK file on your PC (in the folder where you opened your terminal)
 
 ### Useful apps
