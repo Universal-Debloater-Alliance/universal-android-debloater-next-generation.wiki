@@ -7,7 +7,7 @@
 -  **Install ADB:**
     - 🐧 Linux: Install Android Platform Tools (either `android-tools` or `adb`) with your package-manager of choice (`apt`, `pacman`, `dnf`, `nix`, etc...)
     - 💻 MacOS
-        1. Install [Homebrew](https://brew.sh/)
+        1. [Install Homebrew](https://brew.sh/)
         2. Run this command:
         ```sh
         brew install android-platform-tools
