@@ -1,6 +1,5 @@
 - ℹ️ **Read the [FAQ](FAQ)!**
 - 💾 **Do a proper backup** of your data! You can never be too careful!
-- ⚙️ From the Settings app (on your Android), you should disconnect/remove/log-out any OEM accounts (when you delete an OEM-account package, it could lock you out of your phone, because it can't associate your identity anymore)
 -  **Install ADB:**
     - 🐧 Linux: Install Android Platform Tools (either [`android-tools`](https://repology.org/project/android-tools/packages) or [`adb`](https://repology.org/project/adb/packages)) with your package-manager of choice
     - 💻 MacOS
@@ -22,6 +21,7 @@
             - Add the installation-directory to your `PATH` environment-variable (convenient)
             - Move UAD-ng to the installation-folder (lazy)
 - [Download UAD-ng here](https://github.com/Universal-Debloater-Alliance/universal-android-debloater/releases/latest)
+- ⚙️ From the Settings app (on your Android), you should disconnect/remove/log-out any OEM accounts (when you delete an OEM-account package, it could lock you out of your phone, because it can't associate your identity anymore)
 - [Allow **USB debug**](https://developer.android.com/tools/adb#Enabling). `UAD*` already runs `adb devices`, so you can skip that. You can connect **wirelessly** by running some `adb` commands; click on the relevant Android version:
     - [11 or later](https://developer.android.com/tools/adb#wireless-android11-command-line)
     - [10 or older](https://developer.android.com/tools/adb#wireless)
