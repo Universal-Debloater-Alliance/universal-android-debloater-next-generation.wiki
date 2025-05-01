@@ -9,17 +9,17 @@
 
 ## Where are the logfiles?
 
-UAD write logs to the user’s cache directory ([see more](https://docs.rs/dirs/latest/dirs/fn.cache_dir.html))
+UAD-ng writes logs to the user’s cache directory ([see more](https://docs.rs/dirs/latest/dirs/fn.cache_dir.html))
 
 - **Linux**: `$XDG_CACHE_HOME/uad` or `$HOME/.cache/uad` (e.g: `/home/alice/uad/`)
 - **Windows**: `Win` + `R` => `%LOCALAPPDATA%\uad` (e.g: `C:\Users\alice\AppData\Local\uad`)
 - **MacOS**: `$HOME/Library/Caches/uad` (e.g: `/Users/alice/Library/Caches/uad/`)
 
 > [!tip]
-> You can easily locate the log-files from UAD-ng by pressing the `Locate the logfiles` button in the `About` section.
+> You can easily locate the log-file from UAD-ng by pressing the `Locate the logfiles` button in the `About` section.
 
 > [!note]
-> The disadvantage of log-files is that they don't include crash data. If you want more information about a crash, you should run UAD-NG from a terminal
+> The disadvantage of logs is that they don't include crash data. If you want more information about a crash, you should run UAD-ng from a terminal
 
 ***
 
