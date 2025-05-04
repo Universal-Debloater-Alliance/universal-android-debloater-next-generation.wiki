@@ -5,7 +5,7 @@ These are just summaries. If you want more details, use a search-engine or ask a
 ## Bootloader
 The loader for the boot sequence. When the user turns-on the device, the BL is the **only** component responsible for "priming" an operating-system to start running.
 
-For Android devices, the BL is also responsible for validating that the read-only storage-partitions have not been tampered or "tainted". This is equivalent to desktop/laptops with UEFI Secure-Boot. Unlocking the BL allows you to rewrite the storage-drive as much as you want, without an OEM key to sign the changes.
+For Android devices, the BL is also responsible for validating that the read-only storage-partitions have not been tampered or "tainted". This is equivalent to desktop/laptops with UEFI Secure-Boot. Unlocking the BL (which typically has OEM-unlock as pre-requisite) allows you to rewrite the storage-drive as much as you want (edit files, re-format file-systems, flash "ROM" images, etc...), without an OEM key to sign the changes.
 
 > [!WARNING]
 > An unlocked BL makes your lock-screen useless, as thieves can trivially read all of your data in `fastboot` mode.
