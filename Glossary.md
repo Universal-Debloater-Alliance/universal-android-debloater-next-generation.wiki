@@ -27,6 +27,17 @@ An **IME is essential for every user**, especially for _accessibility_ reasons. 
 
 In some cases, the OEM password/PIN lock-screen depends on an IME being installed. You **won't be able to unlock** your device if you remove all IMEs.
 
+## OEM
+It stands for [**o**riginal **e**quipment **m**anufacturer](https://en.wikipedia.org/wiki/Original_equipment_manufacturer), AKA "the people and machines that built your phone and its system".
+
+OEMs don't work alone. They might have contracts with other corporations (which may be OEMs themselves) which force them to do stuff such as:
+- Install Facebook on your phone
+- Pre-install McAfee, or any other anti-malware app
+- Provide GIFs and stickers on the keyboard app (from Tenor, Bitmoji, etc...)
+- Collect and share your data with China (or any other 3rd-party)
+
+This is why you should read the [Terms&Conditions](https://en.wikipedia.org/wiki/Contractual_term) and [privacy-policy](https://en.wikipedia.org/wiki/Privacy_policy). Yes, those are long, but it doesn't have to be that way. If contracts were "linkable" and standardized (e.g. [software-libraries](https://en.wikipedia.org/wiki/Glibc) and [open-source licenses](https://spdx.org/licenses/)), then this wouldn't be such a big problem.
+
 ## Overlay
 Multiple meanings:
 - A GUI element that an app **draws over other apps** (there is a permission of the same name). The other permission is Picture-in-Picture.
