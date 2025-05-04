@@ -1,0 +1,33 @@
+Here is a list of terms, words, names, jargon, etc... that you might find across this repo, or anything Android-related.
+
+These are just summaries. If you want more details, use a search-engine or ask a professional.
+
+## Bootloader
+The loader for the boot sequence. When the user turns-on the device, the BL is the **only** component responsible for "priming" an operating-system to start running.
+
+For Android devices, the BL is also responsible for validating that the read-only storage-partitions have not been tampered or "tainted". This is equivalent to desktop/laptops with UEFI Secure-Boot. Unlocking the BL allows you to rewrite the storage-drive as much as you want, without an OEM key to sign the changes.
+
+> [!WARNING]
+> An unlocked BL makes your lock-screen useless, as thieves can trivially read all of your data in `fastboot` mode.
+
+Rather than rooting, it is recommended to only unlock the BL. As `root` access is much more volatile and dangerous.
+
+> [!CAUTION]
+> Rewriting arbitrary memory is more than just "changing bit values". Do so responsibly, and be well informed before you do anything, otherwise you'll regret it.
+
+## IME
+It stands for **I**nput **Me**thod. Typically a keyboard, but can also be a:
+- voice-to-text app (such as Google Speech Services)
+- hand-writing panel
+- gesture typing (GBoard slide-to-type)
+
+An IME is more than just forwarding raw-data, as it can also interpret especial sequences of keys (for emojis, symbols, or control-codes), recognize dictation (such as "period" becoming "." instead of literally "period"), and more.
+
+An **IME is essential for every user**, especially for _accessibility_ reasons. Therefore, if you remove an IME, you must ensure there is **another IME to replace it**.
+
+In some cases, the OEM password/PIN lock-screen depends on an IME being installed. You **won't be able to unlock** your device if you remove all IMEs.
+
+## Overlay
+Multiple meanings:
+- A GUI element that an app **draws over other apps** (there is a permission of the same name). The other permission is Picture-in-Picture.
+- A "skin"/theme that styles the appearance and animations of an app activity. The overlay is almost always an OEM package, while the overlayed app is typically part of AOSP. Overlays are a cheap way of modding Android.
