@@ -30,4 +30,4 @@ In some cases, the OEM password/PIN lock-screen depends on an IME being installe
 ## Overlay
 Multiple meanings:
 - A GUI element that an app **draws over other apps** (there is a permission of the same name). The other permission is Picture-in-Picture.
-- A "skin"/theme that styles the appearance and animations of an app activity. The overlay is almost always an OEM package, while the overlayed app is typically part of AOSP. Overlays are a cheap way of modding Android.
+- A "skin"/theme that styles the appearance and animations of an [app activity](https://developer.android.com/guide/components/activities/intro-activities). The overlay is almost always an OEM package, while the overlayed app is typically part of AOSP. Overlays are a cheap way of modding Android.
