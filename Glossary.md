@@ -3,9 +3,9 @@ Here is a list of terms, words, names, jargon, etc... that you might find across
 These are just summaries. If you want more details, use a search-engine or ask a professional.
 
 ## Bootloader
-The loader for the boot sequence. When the user turns-on the device, the BL is the **only** component responsible for "priming" an operating-system to start running.
+The [loader of the boot sequence](https://source.android.com/docs/core/architecture/bootloader). When the user turns-on the device, the BL is **the** component responsible for "priming" an operating-system to start running.
 
-For Android devices, the BL is also responsible for validating that the read-only storage-partitions have not been tampered or "tainted". This is equivalent to desktop/laptops with UEFI Secure-Boot. Unlocking the BL (which typically has OEM-unlock as pre-requisite) allows you to rewrite the storage-drive as much as you want (edit files, re-format file-systems, flash "ROM" images, etc...), without an OEM key to sign the changes.
+For Android devices, the BL is also responsible for [validating read-only storage-partitions](https://source.android.com/docs/security/features/verifiedboot/) (equivalent to desktop/laptops with UEFI Secure-Boot). Unlocking the BL (which typically has OEM-unlock as pre-requisite) allows you to rewrite the storage-drive as much as you want (edit files, re-format file-systems, flash "ROM" images, etc...), without an OEM key to sign the changes.
 
 > [!WARNING]
 > An unlocked BL makes your lock-screen useless, as thieves can trivially read all of your data in `fastboot` mode.
@@ -40,5 +40,5 @@ This is why you should read the [Terms&Conditions](https://en.wikipedia.org/wiki
 
 ## Overlay
 Multiple meanings:
-- A GUI element that an app **draws over other apps** (there is a permission of the same name). The other permission is Picture-in-Picture.
+- A GUI element that an app _draws over other apps_ (there is a permission of the same name). The other permission is Picture-in-Picture.
 - A "skin"/theme that styles the appearance and animations of an [app activity](https://developer.android.com/guide/components/activities/intro-activities). The overlay is almost always an OEM package, while the overlayed app is typically part of AOSP. Overlays are a cheap way of modding Android.
