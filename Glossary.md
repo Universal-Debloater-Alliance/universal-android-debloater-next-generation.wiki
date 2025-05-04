@@ -42,3 +42,19 @@ This is why you should read the [Terms&Conditions](https://en.wikipedia.org/wiki
 Multiple meanings:
 - A GUI element that an app _draws over other apps_ (there is a permission of the same name). The other permission is Picture-in-Picture.
 - A "skin"/theme that styles the appearance and animations of an [app activity](https://developer.android.com/guide/components/activities/intro-activities). The overlay is almost always an OEM package, while the overlayed app is typically part of AOSP. Overlays are a cheap way of modding Android.
+
+## UID
+It could mean "**U**nique **Id**entifier", but we'll define the more nuanced [**U**ser **Id**entifier"](https://developer.android.com/reference/android/os/Process), as it's more helpful to understand.
+
+Android's Security Model heavily relies on the Linux permission system. In Unix-like kernels, processes **run in behalf of a user**. That is, a running program has the same level of access as the user (human or not) that invoked it.
+
+> [!note]
+> Remember "Run as admin" from Windows? Yes, WindowsNT works like that, too. iOS and MacOS also do that internally.
+
+For easier [sandboxing](https://source.android.com/docs/security/app-sandbox), each Android package is assigned to a (numeric) Unix user. Even `adb shell` has its pack-UID combo associated to it: UID=`2000` (username=`shell`)
+
+Some system packs **share UIDs** with other system apps, which makes them behave _somewhat as if they were one package_.
+
+The most commonly-shared UID is `1000` (named `system`).
+
+This is one of many reasons why removing a system package can have side-effects on a totally-unrelated package!
