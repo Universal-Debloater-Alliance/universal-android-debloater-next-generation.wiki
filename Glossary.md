@@ -46,7 +46,7 @@ Multiple meanings:
 ## UID
 It could mean "**U**nique **Id**entifier", but we'll define the more nuanced [**U**ser **Id**entifier"](https://developer.android.com/reference/android/os/Process), as it's more helpful to understand.
 
-Android's Security Model heavily relies on the Linux permission system. In Unix-like kernels, processes **run in behalf of a user**. That is, a running program has the same level of access as the user (human or not) that invoked it.
+Android's Security Model heavily relies on the Linux permission system. On Unix-like kernels, processes **run in behalf of a user**. That is, a running program has the same level of access as the user (human or not) that invoked it.
 
 > [!note]
 > Remember "Run as admin" from Windows? Yes, WindowsNT works like that, too. iOS and MacOS also do that internally.
