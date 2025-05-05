@@ -54,7 +54,7 @@ Comparison:
 
 TLDR: It's actually not possible.
 
-All pre-installed APKs are in the `/system` partition. This partition is read-only, and only the [OEM](Glossary#OEM) has the right to write to it through updates (OTA and/or wired), unlock the [bootloader](Glossary#Bootloader).
+All pre-installed APKs are in the `/system` partition. This partition is read-only, and only the [OEM](Glossary#OEM) has the right to write to it through updates (OTA and/or wired), unless you unlock the [bootloader](Glossary#Bootloader).
 
 System apps also use another partition: the `/data` partition (also called user-space). All the users' data and cache are stored in this partition. It basically stores all the modifications you have done in the device. All the apps you install are fully stored in there, including updated system APKs.
 FYI, performing a factory-reset from recovery is simply doing a wipe of `/data` and a wipe of `/cache`.
