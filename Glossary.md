@@ -24,6 +24,11 @@ An IME is **essential for every human user**, especially for _accessibility_ rea
 
 In some cases, the OEM password/PIN lock-screen depends on an IME being installed. You **won't be able to unlock** your device if you remove all IMEs.
 
+If you've restored an IME after removing everything, you might have to run this command:
+```sh
+adb shell ime reset
+```
+
 ## OEM
 It stands for [**o**riginal **e**quipment **m**anufacturer](https://en.wikipedia.org/wiki/Original_equipment_manufacturer), AKA "the people and machines that built your phone and its system".
 
