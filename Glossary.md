@@ -51,7 +51,7 @@ Android's Security Model heavily relies on the Linux permission system. In Unix-
 > [!note]
 > Remember "Run as admin" from Windows? Yes, WindowsNT works like that, too. iOS and MacOS also do that internally.
 
-For easier [sandboxing](https://source.android.com/docs/security/app-sandbox), each Android package is assigned to a (numeric) Unix user. Even `adb shell` has its pack-UID combo associated to it: UID=`2000` (username=`shell`)
+For easier [sandboxing](https://source.android.com/docs/security/app-sandbox), each Android package is assigned to a (numeric) Unix user. Even `adb shell` has its own combo associated to it: pack=`com.android.shell`, UID=`2000`, username=`shell`.
 
 Some system packs **share UIDs** with other system apps, which makes them behave _somewhat as if they were one package_.
 
