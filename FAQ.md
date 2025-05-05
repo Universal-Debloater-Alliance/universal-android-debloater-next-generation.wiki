@@ -1,7 +1,7 @@
 # FAQ
 
 ## What does that term mean?
-If you're confused about some jargon, or are looking for a definition, we have [a glossary for that](Glossary)
+If you're confused about some jargon, or want to get more details about something (including the how, the why, etc...), we have [a glossary for that](Glossary)
 
 ## How are removals chosen?
 
