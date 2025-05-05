@@ -20,7 +20,7 @@ It stands for **I**nput **Me**thod. Typically a keyboard, but can also be a:
 
 An IME is more than just forwarding raw-data, as it can also interpret especial sequences of keys (for emojis, symbols, or control-codes), recognize dictation (such as "period" becoming "." instead of literally "period"), and more.
 
-An **IME is essential for every user**, especially for _accessibility_ reasons. Therefore, if you remove an IME, you must ensure there is **another IME to replace it**.
+An IME is **essential for every human user**, especially for _accessibility_ reasons. Therefore, if you remove an IME, you must ensure there is **another IME to replace it**.
 
 In some cases, the OEM password/PIN lock-screen depends on an IME being installed. You **won't be able to unlock** your device if you remove all IMEs.
 
