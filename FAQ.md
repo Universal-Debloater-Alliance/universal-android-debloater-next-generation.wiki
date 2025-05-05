@@ -1,10 +1,13 @@
 # FAQ
 
+## What does that term mean?
+If you're confused about some jargon, or are looking for a definition, we have [a glossary for that](Glossary)
+
 ## How are removals chosen?
 
 - `Recommended` -- Any package that's safe to uninstall ([this will change](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/583)), and/or apps available through whatever app-store is built-in (G Play, Samsung Galaxy Store, etc...). Despite being "safe to remove", you should review them anyways, as different people have different needs and preferences.
 - `Advanced` -- Breaks obscure or minor parts of functionality, or apps that aren't easily enabled/installed through Settings/Google Play. This category is also used for apps that are useful (default keyboard/gallery/launcher/music app.) but that can easily be replaced by a better alternative. This removal-type [might be merged with `Expert` in the future](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/583#issuecomment-2291902585).
-- `Expert` -- Breaks widespread and/or important functionality, but nothing important to the basic operation of the operating system. Removing an `Expert` package *should not* bootloop the device (unless mentioned in the description) but we can't guarantee it 100%.
+- `Expert` -- Breaks widespread and/or important functionality, but nothing important to the basic operation of the operating system. Removing an `Expert` package *should not* boot-loop the device (unless mentioned in the description) but we can't guarantee it 100%.
 - `Unsafe` -- Can break vital parts of the operating system. Removing an `Unsafe` package have an extremely high risk of boot-looping your device.
 
 ## Where are the logfiles?
@@ -51,14 +54,7 @@ Comparison:
 
 TLDR: It's actually not possible.
 
-All pre-installed APKs are in the `/system` partition, by the device manufacturer (OEM). This partition is read-only, and only the manufacturer has the right to write to it through updates (OTA and/or wired), unless you OEM-unlock your device, which then allows you to unlock the bootloader.
-
-> [!tip]
-> You don't _need_ `root`, as `fastboot` mode (with unlocked bootloader) allows you to edit the entire file-system, or even format the storage with a different file-system.
->
-> Be warned: unlocking the bootloader **will factory-reset**. Android does this for security reasons.
->
-> `root` is just convenient, because it gives you runtime privileges, at the cost of being very unsafe!
+All pre-installed APKs are in the `/system` partition. This partition is read-only, and only the [OEM](Glossary#OEM) has the right to write to it through updates (OTA and/or wired), unlock the [bootloader](Glossary#Bootloader).
 
 System apps also use another partition: the `/data` partition (also called user-space). All the users' data and cache are stored in this partition. It basically stores all the modifications you have done in the device. All the apps you install are fully stored in there, including updated system APKs.
 FYI, performing a factory-reset from recovery is simply doing a wipe of `/data` and a wipe of `/cache`.
@@ -157,7 +153,7 @@ If I don't have the phone on hand, I can't do anything... but you do! and it wil
 
 We'd gladly add your list into this software!
 
-See the [How to contribute section](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/How-to-contribute)
+See the [How to contribute section](How-to-contribute)
 
 ***
 
