@@ -14,7 +14,7 @@ For Android devices, the BL is also responsible for [validating read-only storag
 
 ## IME
 It stands for **I**nput **Me**thod. Typically a keyboard, but can also be a:
-- voice-to-text app (such as Google Speech Services)
+- speech-to-text app (such as Google Speech Services)
 - hand-writing panel
 - gesture typing (GBoard slide-to-type)
 
