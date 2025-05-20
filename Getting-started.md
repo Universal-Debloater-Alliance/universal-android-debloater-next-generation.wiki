@@ -9,7 +9,7 @@
         brew install android-platform-tools
         ```
     - 🪟 Windows
-        1. [Install WinGet](/microsoft/winget-cli) (alternatively, you can use [Scoop](/ScoopInstaller/Scoop) or [Choco](/chocolatey/choco), but the pack name is different)
+        1. [Install WinGet](/microsoft/winget-cli) (alternatively, you can use [Scoop](/ScoopInstaller/Scoop) or [Choco](/chocolatey/choco), but the cmd is different)
         2. Run this command:
         ```ps1
         winget install --id Google.PlatformTools
