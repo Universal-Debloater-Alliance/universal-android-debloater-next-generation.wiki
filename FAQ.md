@@ -1,4 +1,4 @@
-# FAQ
+# Frequently Asked Questions
 
 ## What does that term mean?
 If you're confused about some jargon, or want to get more details about something (including the how, the why, etc...), we have [a glossary for that](Glossary)
