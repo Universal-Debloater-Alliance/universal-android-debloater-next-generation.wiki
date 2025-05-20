@@ -107,7 +107,7 @@ Before Android 6.x (Marshmallow), `pm disable <package>` or `pm disable-user --u
 ## What are the ADB commands used by UAD-NG?
 
 > [!note]
-> We recommend reading the logs, or [the actual source code](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/main/src/core/sync.rs), as this documentation can quickly become outdated.
+> We recommend reading the logs, or [the actual source code](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/main/src/core/sync.rs)
 
 ### Android 6+
 
