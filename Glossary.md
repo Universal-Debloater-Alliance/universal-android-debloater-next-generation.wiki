@@ -12,6 +12,11 @@ For Android devices, the BL is also responsible for [validating read-only storag
 >
 > An unlocked BL makes your lock-screen useless, as thieves can read all of your data
 
+## Content Provider
+Databases that provide centralized (shared between apps) management of data: https://developer.android.com/guide/topics/providers/content-providers . These packages typically don't have executable code of their own; Instead, other apps query their interface to fetch data.
+
+The most well-known example is "Media Storage" (`com.google.android.providers.media.module`)
+
 ## IME
 It stands for **I**nput **Me**thod. Typically a keyboard, but can also be a:
 - speech-to-text app (such as Google Speech Services)
