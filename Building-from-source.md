@@ -18,6 +18,8 @@ cargo build --release
 ```sh
 cargo install --path . --config 'build.rustflags="-C target-cpu=native"'
 ```
+> [!tip]
+> Both of those commands use the `release` profile by default. You might want the super-optimized [`opt`](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/4f25c200726f015b6c18e9a3372d11e200fb4c1d/Cargo.toml#L50-L56) by adding the `--profile=opt` flag. That's only recommended if you re-build rarely, as frequent rebuilding of `opt` defeats the purpose of using it (save time and energy)
 
 To update, repeat from step#3. `git pull` is recommended if you want to update frequently (saves bandwidth).
 
