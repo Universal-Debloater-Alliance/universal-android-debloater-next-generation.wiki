@@ -148,7 +148,7 @@ You can, for instance, freeze Play Store and Google Play Services (not recommend
 > [!tip]
 > If you want to "Un-Google" without major consequences, then you might be interested in [GmsCore](https://github.com/microg/GmsCore)
 
-If you plan to replace stock apps (Gallery, Videos etc...) by other apps, we'd like to propose the install of FOSS replacement, stay tuned.
+If you plan to replace stock apps (Gallery, Videos etc...), then you might like [Fossify](https://github.com/FossifyOrg/)
 
 ***
 
