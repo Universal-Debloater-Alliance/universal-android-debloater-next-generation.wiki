@@ -20,7 +20,11 @@ This is the "home-page" of the UADNG app, as it provides all of the frequently-u
 
 1. "Select all" check-box
 2. Search bar. As of now, the search-engine is extremely bare-bones. It just finds packages where the ID (name) contains the query as an identical (case-sensitive and continuous) sub-string. In the next release, [it'll search descriptions](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/pull/977) as well!
-3. 4 Filters: user/profile (enumerated by the Android), removal-level (from `uad_lists.json`), state (reported by the Android), vendor/source/developer "list" (from `uad_lists.json`).
+3. Filters:
+	1. user/profile (enumerated by the Android)
+	2. removal-level (from `uad_lists.json`)
+	3. state (reported by the Android)
+	4. vendor/source/developer "list" (from `uad_lists.json`)
 4. The actual package list. Clicking a pack will display its description below.
 5. Description box. This info comes from `uad_lists.json`
 6. "Export current selection" button. This will write the names of the packs, 1 per line, to `selection_export.txt`, in the same directory where the program file is located.
