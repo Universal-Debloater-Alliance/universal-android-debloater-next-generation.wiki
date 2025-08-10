@@ -24,7 +24,7 @@ UAD-ng writes logs to the user’s cache directory ([see more](https://docs.rs/d
 - **MacOS**: `$HOME/Library/Caches/uad` (e.g: `/Users/alice/Library/Caches/uad/`)
 
 > [!tip]
-> You can easily locate the log-file from UAD-ng by pressing the `Locate the logfiles` button in the `About` section.
+> You can easily locate the log-file from UAD-ng by pressing the `Locate the logfiles` button in the ["About" section](Usage#About-view).
 
 > [!note]
 > The disadvantage of logs is that they don't include crash data. If you want more information about a crash, you should run UAD-ng from a terminal
