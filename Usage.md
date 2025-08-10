@@ -1,5 +1,5 @@
 # Intro
-This app is simpler than ADB, but it's quite powerful, so here you'll see how to make the most of it, while following best-practices.
+This app is simpler than ADB, but it's quite powerful. Here you'll learn how to make the most of it, while following best-practices!
 
 At the top of the window, you should see (left to right):
 1. **Reboot:** This reboots the currently-selected device (if any is detected). Useful for testing significant changes to an Android, or to fix a minor issue after disabling a package. **⚠️ WARNING:** There is no confirmation prompt! Any open activities will lose their data.
@@ -8,7 +8,7 @@ At the top of the window, you should see (left to right):
 	- clears the search-box and filters.
 	- tries to update the cached `uad_lists.json` file.
 3. **Device picker:** This is a combo-box that lists _authorized_ devices. You won't see an Android if it hasn't allowed ADB connections.
-4. **Version:** app version numbers.
+4. **Version:** UADNG app version numbers.
 5. **"Apps":** The apps view (explained later)
 5. **"About":** The "about" view (explained later)
 5. **"⚙":** The settings view (explained later)
@@ -16,7 +16,7 @@ At the top of the window, you should see (left to right):
 You can think of view-switching buttons as "tabs" if you like.
 
 ## Apps view
-This is the "home-page" of the app, as it provides all of the frequently-used features. You should see (from left to right, top to bottom):
+This is the "home-page" of the UADNG app, as it provides all of the frequently-used features. You should see (from left to right, top to bottom):
 
 1. "Select all" check-box
 2. Search bar. As of now, the search-engine is extremely bare-bones. It just finds packages where the ID (name) contains the query as an identical (case-sensitive and continuous) sub-string. In the next release, [it'll search descriptions](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/pull/977) as well!
@@ -29,14 +29,14 @@ This is the "home-page" of the app, as it provides all of the frequently-used fe
 The app/pack list only shows packages reported as _"system"_, not _"third-party"_ by the Android device (we have no control over these categories). This was an intentional design choice, but [it might change in the future](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/856).
 
 ## About view
-Here you'll find metadata about the app itself, update buttons, ADB version, and buttons that open URLs in your default browser (for remote stuff) or file-manager (for local stuff, such as the log-file)
+Here you'll find meta-data about the UADNG app itself, update buttons, ADB version, and buttons that open URLs in your default browser (for remote stuff) or file-manager (for local stuff, such as the log-file)
 
 ## Settings
-This view is for controlling the behavior of the app, including the color-scheme (theme).
+This view is for controlling/configuring the behavior of UADNG, including the color-scheme (theme). You can also edit the config file directly (it's just TOML text), if you know the expected format.
 
-"General" settings are "global", they apply to the app, not a specific device. "Device" settings apply on a per-device basis.
+"General" settings are "global", they apply to UADNG, not a specific device or app. "Device" settings apply on a per-device basis.
 
-You'll also find the "Snapshot" (shown as "Backup / Restore") feature here. It makes UAD create files that remember the package-states
+You'll also find the "Snapshot" (shown as "Backup / Restore") feature here. It makes UAD create files that remember the package-states in a file, which you can later use to apply those states again. This is quite helpful after factory-resets, or major OEM upgrades.
 
 # Misc
 UAD (legacy) and UAD-NG don't run the `adb kill-server` command when you close the app. This is intentional, as the app doesn't know if something else (such as the human user, or another program) is using ADB. If you want to free-up some RAM, you should run that cmd after you close the app. Don't worry about CPU, ADB is light-weight!
