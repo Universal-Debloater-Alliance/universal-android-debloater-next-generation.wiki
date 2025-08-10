@@ -38,6 +38,8 @@ Here you'll find meta-data about the UADNG app itself, update buttons, ADB versi
 ## Settings
 This view is for controlling/configuring the behavior of UADNG, including the color-scheme (theme). You can also edit the config file directly (it's just TOML text), if you know the expected format.
 
+The "Auto" theme detects your desktop color-scheme (light or dark) when UADNG starts. It's not "live", and it doesn't sync when you select it, so you have to re-open UADNG to ensure the theme is synced. This is [intentional behavior](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/pull/702), unfortunately. We'll try to improve this in the future.
+
 "General" settings are "global", they apply to UADNG, not a specific device or app. "Device" settings apply on a per-device basis.
 
 You'll also find the "Snapshot" (shown as "Backup / Restore") feature here. It makes UAD create files that remember the package-states in a file, which you can later use to apply those states again. This is quite helpful after factory-resets, or major OEM upgrades.
