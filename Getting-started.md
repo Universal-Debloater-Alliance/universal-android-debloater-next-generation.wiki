@@ -25,6 +25,7 @@
 - [Allow **USB debug**](https://developer.android.com/tools/adb#Enabling). `UAD*` already runs `adb devices`, so you can skip that. Alternatively, you can connect **🛜 wirelessly** by running some `adb` commands; click on the relevant Android version:
     - [11 or later](https://developer.android.com/tools/adb#wireless-android11-command-line)
     - [10 or older](https://developer.android.com/tools/adb#wireless)
+- ℹ️ **Read the [usage manual](Usage)**
 
 **NOTES:**
 - For Linux & Mac users, if UAD-ng doesn't run, ensure it has e**x**ecution permission:
