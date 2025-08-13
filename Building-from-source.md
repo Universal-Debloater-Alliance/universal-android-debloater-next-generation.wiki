@@ -1,5 +1,5 @@
 1. Install build-dependencies for your target platform:
-    - Linux: we recommend installing `clang` ([why](https://github.com/rui314/mold/blob/c9fa7111a2c16c9a130e7362a120300f3e246da4/README.md?plain=1#L130-L131)) and [the `mold` linker](https://github.com/rui314/mold#install), for debug mode. You can get away with `gcc`+`ld` alone (less bloat), but you must edit `.cargo/config.toml` after cloning this repo.
+    - Linux: install a C compiler, such as Clang or GCC. Optionally, [install the `mold` linker](https://github.com/rui314/mold#Installation) (and [configure it](https://github.com/rui314/mold/blob/7e0b728378ffca93c39666d128fe280cdd81d895/README.md?plain=1#L118-L141)), for incremental (debug/develop) builds.
     - Windows: ensure MSVC is installed
     - Mac: you might have to run `brew install coreutils`
 2. Install the [Rust](https://www.rust-lang.org/tools/install) toolchain.
