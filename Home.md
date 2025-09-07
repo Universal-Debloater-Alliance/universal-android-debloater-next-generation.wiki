@@ -13,7 +13,7 @@ To get started, please read the _[FAQ](FAQ)_ and the _[Getting started](Getting-
 ## Features
 
 - 🗑️ Uninstall/Disable and Restore/Enable system packages
-- 🔍 [Incremental search](https://en.wikipedia.org/wiki/Incremental_search) for package names. [Description search](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/184) is planned
+- 🔍 [Incremental search](https://en.wikipedia.org/wiki/Incremental_search) for package names. [Description search will be available](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/pull/977) in the next release!
 - 🔄 Export/Import your selection in `uad_exported_selection.txt`
 - 📷 Snapshot of pack states (Backup/Restore app removals): so that you can painlessly debloat a new phone, or restore your choices after an OTA update
 - 👥 Multi-user support (e.g. apps in work profiles)
