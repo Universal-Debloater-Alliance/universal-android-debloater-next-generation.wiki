@@ -12,7 +12,9 @@ For Android devices, the BL is also responsible for [validating read-only storag
 >
 > An unlocked BL makes your lock-screen useless, as thieves can read all of your data
 
-See also: [Devices that you should avoid](https://github.com/melontini/bootloader-unlock-wall-of-shame)
+See also:
+- [Devices that you should avoid](https://github.com/melontini/bootloader-unlock-wall-of-shame)
+- [More info about unlocking](https://consumerrights.wiki/Bootloader_unlocking)
 
 ## Content Provider
 Databases that provide centralized (shared between apps) management of data: https://developer.android.com/guide/topics/providers/content-providers . These packages typically don't have executable code of their own; Instead, other apps query their interface to fetch data.
