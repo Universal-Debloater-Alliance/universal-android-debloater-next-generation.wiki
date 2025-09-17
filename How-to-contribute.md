@@ -25,6 +25,10 @@ A package is defined like this:
 - **`dependencies`** & **`neededBy`** ("reverse-deps", might be removed because it's redundant): Define relationships between packs. They're not intended to be an exhaustive set. Only the **absolutely-required** deps are listed. Unlike a "typical" package-manager, UAD-ng [**doesn't auto-remove** dependent packs](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/discussions/608#discussioncomment-10731497) when their deps are removed (this might change in the future).
 - **`labels`**: Will be removed in a future version, especially when [description search](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/184) is implemented.
 
+> [!tip]
+> If an app is a Pixel-exclusive, `list` should be `Oem` not `Google` (this is just a rule-of-thumb, not strict).
+> `Google` is more appropriate for Gapps that might be installed on any device.
+
 ### Decompile an APK
 
 - [Jadx](https://github.com/skylot/jadx) (recommended)
