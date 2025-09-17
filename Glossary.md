@@ -64,6 +64,11 @@ For most use-cases, you don't _need_ `root`, as `fastboot` mode (with unlocked [
 
 BTW, the term "rooting a device" is misleading, as `root` is a concept that only exists if there's an OS. You don't root the hardware, you root the software.
 
+## Tethering
+Commonly known as "Hotspot", turns your phone into a WiFi access-point.
+
+In general, [tethering](https://en.wikipedia.org/wiki/Tethering) happens whenever a device becomes a "network bridge". It's not a WiFi-exclusive thing.
+
 ## UID
 It could mean "**U**nique **Id**entifier", but we'll define the more nuanced [**U**ser **Id**entifier"](https://developer.android.com/reference/android/os/Process), as it's more helpful to understand.
 
