@@ -6,7 +6,8 @@
 3. Clone this repository however you like. If you won't contribute PRs then you should only download the contents as:
     - Latest commit
     ```sh
-    git clone --depth 1 https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation.git
+	# https://github.blog/open-source/git/get-up-to-speed-with-partial-clone-and-shallow-clone
+    git clone --filter=blob:none https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation
     ```
     - [GZipped TAR](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/archive/refs/heads/main.tar.gz)
     - [ZIP](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/archive/refs/heads/main.zip)
