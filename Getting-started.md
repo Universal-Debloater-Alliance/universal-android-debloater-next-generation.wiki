@@ -4,13 +4,13 @@
     - 🐧 Linux: Install Android Platform Tools (either [`android-tools`](https://repology.org/project/android-tools/packages) or [`adb`](https://repology.org/project/adb/packages)) with your package-manager of choice
     - 💻 MacOS
         1. [Install Homebrew](https://brew.sh/)
-        2. Run this command:
+        2. Open the terminal app then run this command:
         ```sh
         brew install android-platform-tools
         ```
     - 🪟 Windows
         1. [Install WinGet](/microsoft/winget-cli) (alternatively, you can use [Scoop](/ScoopInstaller/Scoop) or [Choco](/chocolatey/choco), but the cmd is different)
-        2. Run this command:
+        2. Open a terminal (such as PowerShell) then run this command (copy-paste then press <kbd>ENTER</kbd>):
         ```ps1
         winget install --id Google.PlatformTools
         ```
