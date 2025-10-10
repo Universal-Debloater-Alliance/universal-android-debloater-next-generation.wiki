@@ -14,7 +14,7 @@
         ```ps1
         winget install --id Google.PlatformTools
         ```
-        3. [Install USB drivers for your device](https://developer.android.com/studio/run/oem-usb#Drivers)
+        3. [Install USB drivers for your device](https://developer.android.com/studio/run/oem-usb#Drivers). If there are no connection problems, then the driver is already installed.
     - Manually. It'll never auto-update, and you won't get [shell-completions](https://en.wikipedia.org/wiki/Command-line_completion). Steps:
         1. [Download](https://developer.android.com/tools/releases/platform-tools#downloads)
         2. Make it available. You can either:
