@@ -80,6 +80,8 @@ This software clears all the system bloat in `/data` and freezes these packages 
 
 ## What's the difference between disabling and uninstalling?
 
+More info [here](ADB-Reference)
+
 - Disable:
   - The app can be easily re-enabled by the system and/or you. However, if you try to enable it from the Settings app, some apps will have the button greyed-out, so you'll need UAD-NG to restore those.
   - Can silently fail, causing the app to be immediately restored.
