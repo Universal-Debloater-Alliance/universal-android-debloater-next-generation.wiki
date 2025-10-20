@@ -47,7 +47,7 @@ OEMs don't work alone. They might have contracts with other corporations (which 
 - Provide GIFs and stickers on the keyboard app (from Tenor, Bitmoji, etc...)
 - Collect and share your data with China (or any other 3rd-party)
 
-This is why you should read the [Terms&Conditions](https://en.wikipedia.org/wiki/Contractual_term) and [privacy-policy](https://en.wikipedia.org/wiki/Privacy_policy). Yes, those are long, but it doesn't have to be that way. If contracts were "linkable" and standardized (e.g. [software-libraries](https://en.wikipedia.org/wiki/Glibc) and [open-source licenses](https://spdx.org/licenses/)), then this wouldn't be such a big problem.
+This is why you should read the [Terms&Conditions](https://en.wikipedia.org/wiki/Contractual_term) and [privacy-policy](https://en.wikipedia.org/wiki/Privacy_policy). Yes, those are long, but it doesn't have to be that way. If contracts were ["linkable" and standardized](https://rudxain.github.io/blog/proposal/DRY-T&C) (e.g. [software-libraries](https://en.wikipedia.org/wiki/Glibc) and [open-source licenses](https://spdx.org/licenses/)), then this wouldn't be such a big problem.
 
 ## Overlay
 Multiple meanings:
