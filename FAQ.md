@@ -100,6 +100,15 @@ If you're debloating anything other than `Recommended`, you should disable rathe
 
 If disabling fails try uninstalling, and vice-versa (see [#632](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/632)). Both seem to consistently fail on some packs (this is device-specific).
 
+***
+
+## I removed an app, but it came back!
+
+- If the package was restored immediately, then it's "protected" by the system in some way.
+- If it was restored after a while, then a system-update could be the culprit.
+
+***
+
 ## Why is the *disable mode setting* not available for my device?
 
 Before Android 6.x (Marshmallow), `pm disable <package>` or `pm disable-user --user <user> <package>` can't be used without root permission.
@@ -154,9 +163,15 @@ If you plan to replace stock apps (Gallery, Videos etc...), then you might like 
 
 ***
 
+## When I filter by OEM, there's nothing
+
+Chinese OEMs (especially Xiaomi and Huawei) have been "recycling" the IDs of AOSP packages for their own (modified & closed-source) apps. So filter by "AOSP" instead.
+
+***
+
 ## There is no debloat list for my phone's brand. Can you add it?
 
-If I don't have the phone on hand, I can't do anything... but you do! and it will be very nice if you can do it ! :smiley:
+If we don't have the device, we can't do anything... but you do! and it will be very nice if you can do it! :smiley:
 
 We'd gladly add your list into this software!
 

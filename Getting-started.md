@@ -21,16 +21,11 @@
             - Add the installation-directory to your `PATH` environment-variable (convenient)
             - Move UAD-ng to the installation-folder (lazy)
 - [Download UAD-ng here](https://github.com/Universal-Debloater-Alliance/universal-android-debloater/releases/latest)
+- For Linux & Mac, ensure the file has e**x**ecution permission. You can do it via the OS GUI, or this command (assuming your shell is in the same folder as the file):
+```sh
+chmod +x uad-ng-*
+```
 - [Allow **USB debug**](https://developer.android.com/tools/adb#Enabling). `UAD*` already runs `adb devices`, so you can skip that. Alternatively, you can connect **🛜 wirelessly** by running some `adb` commands; click on the relevant Android version:
     - [11 or later](https://developer.android.com/tools/adb#wireless-android11-command-line)
     - [10 or older](https://developer.android.com/tools/adb#wireless)
 - ℹ️ **Read the [usage manual](Usage)**
-
-**NOTES:**
-- For Linux & Mac users, if UAD-ng doesn't run, ensure it has e**x**ecution permission:
-```sh
-chmod +x uad-ng-*
-```
-- Chinese phone users may need to use the AOSP list (instead of "OEM") to remove some stock apps,
-because those Chinese manufacturers (especially Xiaomi and Huawei) have been using the IDs of AOSP packages for their own (modified & closed-source) apps.
-- You might have to run this software whenever you install an OEM system-update to your phone, as some _uninstalled_ apps could be reinstalled.
