@@ -2,7 +2,7 @@
 - 💾 **Do a proper backup** of your data! You can never be too careful!
 -  **Install ADB:**
     - 🐧 Linux: Install Android Platform Tools (either [`android-tools`](https://repology.org/project/android-tools/packages) or [`adb`](https://repology.org/project/adb/packages)) with your package-manager of choice
-    - 💻 MacOS
+    - 🍎💻 MacOS
         1. [Install Homebrew](https://brew.sh/)
         2. Open the terminal app then run this command:
         ```sh
