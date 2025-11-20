@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> We only officially support the 3 major kernels (WindowsNT, Linux, Darwin/XNU), because those are the main ones with ADB binaries available. We can't guarantee UAD-NG will work on other OSes. However, if you have issues running it on POSIX systems, we'd like to know why
+
 1. Install build-dependencies for your target platform:
     - Linux: install a C compiler, such as Clang or GCC. Optionally, [install the `mold` linker](https://github.com/rui314/mold#Installation) (and [configure it](https://github.com/rui314/mold/blob/7e0b728378ffca93c39666d128fe280cdd81d895/README.md?plain=1#L118-L141)), for incremental (debug/develop) builds.
     - Windows: ensure MSVC is installed
