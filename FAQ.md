@@ -35,8 +35,9 @@ UAD-ng writes logs to the user’s cache directory ([see more](https://docs.rs/d
 
 There are many reasons why this might happen.
 
-0. Ensure the file is executable: On Windows, the anti-malware program may prevent you from running the app. On Unix (Linux and Mac), you should ensure proper permissions are set (if you followed the installation instructions correctly, don't worry about this)
-1. Check the logs: if there are logs, then it's likely the GUI didn't render properly, or the window couldn't even open. This might be a problem with Iced, `wgpu`, or Vulkan. You should try setting the `WGPU_BACKEND` environment-variable to `gl` before opening UADNG, which is more likely to be compatible with your hardware, as it uses `tiny_skia` instead of the (faster) Vulkan.
+0. The **Linux binaries require GNU-libC**. You'll need to [build the source-code](Building-from-source) if you want binaries that work without `glibc`. If you use any Debian-based OS (such as Ubuntu and Linux-Mint), you already have `glibc`.
+1. Ensure the file is executable: On Windows, the anti-malware program may prevent you from running the app. On Unix (Linux and Mac), you should ensure proper permissions are set (if you followed the installation instructions correctly, don't worry about this)
+2. Check the logs: if there are logs, then it's likely the GUI didn't render properly, or the window couldn't even open. This might be a problem with Iced, `wgpu`, or Vulkan. You should try setting the `WGPU_BACKEND` environment-variable to `gl` before opening UADNG, which is more likely to be compatible with your hardware, as it uses `tiny_skia` instead of the (faster) Vulkan.
 
 [See also](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/813)
 
