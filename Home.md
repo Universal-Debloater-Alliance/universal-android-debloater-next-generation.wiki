@@ -70,7 +70,7 @@ NB: [System apps cannot truly be uninstalled without root](https://github.com/Un
 | Italy   | TIM, Vodafone                   |
 
 
-## Worth reading
+## See also
 
 - [An Analysis of Pre-installed Android Software](https://www.researchgate.net/publication/332932516_An_Analysis_of_Pre-installed_Android_Software)
 - [Android Mobile OS Snooping By Samsung, Xiaomi, Huawei and Realme Handsets](https://www.scss.tcd.ie/Doug.Leith/Android_privacy_report.pdf)
