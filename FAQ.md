@@ -38,7 +38,7 @@ There are many reasons why this might happen.
 0. The **Linux and Windows executables only work on 64bit x86** (AMD & Intel) CPUs. If you need to run this app on other CPUs (such as ARM), [build it from source-code](Building-from-source). If there's enough demand, we _might_ include ARM64 executables on the "Releases" page.
 1. The **Linux executables require GNU-libC**. If you want binaries that work without `glibc`, you'll need to build from source . If you use any Debian-based OS (such as Ubuntu and Linux-Mint), you already have `glibc`.
 2. **Ensure the file is executable**: On Windows, the anti-malware program may prevent you from running the app. On Unix (Linux and Mac), you should ensure proper permissions are set (if you followed the installation instructions correctly, don't worry about this)
-3. **Check the logs**: if there are logs, then it's likely the GUI didn't render properly, or the window couldn't even open. This might be a problem with Iced, `wgpu`, or Vulkan. You should try setting the `WGPU_BACKEND` environment-variable to `gl` before opening UADNG, which is more likely to be compatible with your hardware, as it uses `tiny_skia` instead of the (faster) Vulkan.
+3. **Check the logs**: if there are logs, then it's likely the GUI didn't render properly, or the window couldn't even open. This might be a problem with [Iced](/iced-rs/iced), [`wgpu`](/gfx-rs/wgpu), or Vulkan. You should try setting the `WGPU_BACKEND` environment-variable to `gl` before opening UADNG, which is more likely to be compatible with your hardware, as it uses `tiny_skia` instead of the (faster) Vulkan.
 
 [See also](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/813)
 
