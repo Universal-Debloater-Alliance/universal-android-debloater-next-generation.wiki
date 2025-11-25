@@ -20,7 +20,7 @@
         2. Make it available. You can either:
             - Add the installation-directory to your `PATH` environment-variable (convenient)
             - Move UAD-ng to the installation-folder (lazy)
-- [Download UAD-ng here](https://github.com/Universal-Debloater-Alliance/universal-android-debloater/releases/latest)
+- [Download UAD-ng here](https://github.com/Universal-Debloater-Alliance/universal-android-debloater/releases/latest). See [compatibility info here](FAQ#uad-ng-doesnt-open).
 - For Linux & Mac, ensure the file has e**x**ecution permission. You can do it via the OS GUI, or this command (assuming your shell is in the same folder as the file):
 ```sh
 chmod +x uad-ng-*
