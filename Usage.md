@@ -9,9 +9,9 @@ At the top of the window, you should see (left to right):
 	- tries to update the cached `uad_lists.json` file.
 3. **Device picker:** This is a combo-box that lists _authorized_ devices. You won't see an Android if it hasn't allowed ADB connections.
 4. **Version:** UADNG app version numbers.
-5. **"Apps":** The apps view (explained later)
-5. **"About":** The "about" view (explained later)
-5. **"⚙":** The settings view (explained later)
+5. **Apps:** The apps view (explained later)
+5. **About:** The "about" view (explained later)
+5. **⚙:** The settings view (explained later)
 
 You can think of view-switching buttons as "tabs" if you like.
 
