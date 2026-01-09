@@ -18,7 +18,7 @@
     - Manually. It'll never auto-update, and you won't get [shell-completions](https://en.wikipedia.org/wiki/Command-line_completion). Steps:
         1. [Download](https://developer.android.com/tools/releases/platform-tools#downloads)
         2. Make it available. You can either:
-            - Add its installation-directory to your `PATH` environment-variable (convenient). If you use Linux/Mac, then you should do that in a login profile (see [Bash](https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html) and [Zsh](https://zsh.sourceforge.io/Doc/Release/Files.html#Startup_002fShutdown-Files) startup files).
+            - Add its installation-directory to your `PATH` [env-var](Glossary#env-var) (convenient). If you use Linux/Mac, then you should do that in a login profile (see [Bash](https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html) and [Zsh](https://zsh.sourceforge.io/Doc/Release/Files.html#Startup_002fShutdown-Files) startup files).
             - Move UAD-ng to the installation-folder (lazy)
 - [Download UAD-ng here](https://github.com/Universal-Debloater-Alliance/universal-android-debloater/releases/latest). See [compatibility info here](FAQ#uad-ng-doesnt-open).
 - For Linux & Mac, ensure the file has e**x**ecution permission. You can do it via the OS GUI, or this command (assuming your shell is in the same folder as the file):

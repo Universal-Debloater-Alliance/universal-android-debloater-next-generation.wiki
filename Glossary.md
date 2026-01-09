@@ -21,6 +21,9 @@ Databases that provide centralized (shared between apps) management of data: htt
 
 The most well-known example is "Media Storage" (`com.google.android.providers.media.module`)
 
+## env-var
+Stands for [**environment variable**](https://en.wikipedia.org/wiki/Environment_variable).
+
 ## IME
 It stands for **I**nput **Me**thod. Typically a keyboard, but can also be a:
 - speech-to-text app (such as Google Speech Services)
