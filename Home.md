@@ -25,51 +25,15 @@ NB: [System apps cannot truly be uninstalled without root](https://github.com/Un
 
 ## Universal Debloat Lists
 
-- GFAM (Google/Facebook/Amazon/Microsoft)
-- AOSP
-- Manufacturers (OEM)
-- Mobile carriers
-- Qualcomm / Mediatek / Miscellaneous
+[Moved here](Debloat-Lists)
 
 ### Manufacturers debloat lists
 
-- [ ] Archos
-- [x] Asus
-- [x] [BBK](https://en.wikipedia.org/wiki/BBK_Electronics) (iQOO, OnePlus, Oppo, Realme, Vivo)
-- [ ] Blackberry
-- [x] Fairphone
-- [ ] Gionee
-- [x] Google
-- [x] Honor
-- [ ] HTC
-- [x] Huawei
-- [x] Infinix
-- [x] LG
-- [x] [Lenovo](https://en.wikipedia.org/wiki/Lenovo)
-- [x] [Motorola](https://en.wikipedia.org/wiki/Motorola_Mobility)
-- [x] Nokia
-- [x] Nubia
-- [x] Nothing Phone
-- [x] Samsung
-- [x] Sony
-- [x] Tecno
-- [x] TCL
-- [ ] Toshiba
-- [x] Unihertz
-- [x] Wiko
-- [x] Xiaomi
-- [x] ZTE
+[Moved here](Debloat-Lists#oems)
 
 ### Mobile carriers debloat lists
 
-| Country | Carriers                        |
-| ------- | ------------------------------- |
-| France  | Altice/Orange, SFR, Free, Bouygues     |
-| USA     | T-Mobile, Verizon, Sprint, AT&T |
-| Germany | Telekom                         |
-| UK      | EE                              |
-| Italy   | TIM, Vodafone                   |
-
+[Moved here](Debloat-Lists#cellular-carriers)
 
 ## See also
 
