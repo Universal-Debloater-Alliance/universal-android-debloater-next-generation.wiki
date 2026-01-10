@@ -16,12 +16,12 @@ To get started, please read the _[FAQ](FAQ)_ and the _[Getting started](Getting-
 - 📷 Snapshot of pack states (Backup/Restore app removals): so that you can painlessly debloat a new phone, or restore your choices after an OTA update
 - 👥 Multi-user support (e.g. apps in work profiles)
 - 📱 Multi-device support: you can connect multiple phones at the same time
-- ⏳ Wide version range support, [all the way back to Android 4](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/FAQ/97b0f73943e063c16d01483169924de839fd5fe7#what-are-the-adb-commands-used-by-uad-ng)!
-- 📜 All your actions are [logged locally](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/FAQ/54b740d2db794b0a5b4f9295ca901944ca5def9d#where-are-the-logfiles), so you never forget what you've done
+- ⏳ Wide version range support, [all the way back to Android 4](FAQ#what-are-the-adb-commands-used-by-uad-ng)!
+- 📜 All your actions are [logged locally](FAQ#where-are-the-logfiles), so you never forget what you've done
 - 🎨 Themes!: 2 🌙 dark and 1 ☀️ light.
 - 🖥️ OS theme sync. If you're a **GNOME** user, please [read this](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/pull/788#issuecomment-2581506644), and [complain here](https://gitlab.gnome.org/GNOME/gnome-control-center/-/issues/1948).
 
-NB: [System apps cannot truly be uninstalled without root](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/FAQ#how-is-it-possible-to-delete-a-system-package-without-root-permission)
+NB: [System apps cannot truly be uninstalled without root](FAQ#how-is-it-possible-to-delete-a-system-package-without-root-permission)
 
 ## Universal Debloat Lists
 
