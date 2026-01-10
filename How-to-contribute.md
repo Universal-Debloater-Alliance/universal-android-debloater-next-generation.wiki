@@ -21,7 +21,7 @@ A package is defined like this:
 },
 ```
 - **`list`**: can be **`Google`**, **`Misc`** (miscellaneous), **`Oem`**, **`Aosp`**, **`Pending`**, **`Carrier`** (ISP).
-- **`removal`**: can be **`Recommended`**, **`Advanced`**, **`Expert`**, **`Unsafe`** ([more info](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/FAQ))
+- **`removal`**: can be **`Recommended`**, **`Advanced`**, **`Expert`**, **`Unsafe`** ([more info](Debloat-Lists#removal-definitions))
 - **`dependencies`** & **`neededBy`** ("reverse-deps", might be removed because it's redundant): Define relationships between packs. They're not intended to be an exhaustive set. Only the **absolutely-required** deps are listed. Unlike a "typical" package-manager, UAD-ng [**doesn't auto-remove** dependent packs](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/discussions/608#discussioncomment-10731497) when their deps are removed (this might change in the future).
 - **`labels`**: Will be removed in a future version, especially when [description search](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/184) is implemented.
 
@@ -39,7 +39,7 @@ A package is defined like this:
 
 > [!tip]
 > We're considering (not confirmed) to add a feature (to UAD-NG) to fetch (`pull`) packages easily. In the meantime, you can use [this tool made by a user](https://github.com/ScharadaValcta/provide-apk-to-uad_ng) (thanks!).
-> 
+>
 > You can also [run this script on Termux](https://gist.github.com/Rudxain/66d308f7de54facf378f37adee49b624), to copy APKs without ADB. You can also use it via ADB, but you have to `adb push` it, then run it on the Android using `adb shell` (this is not the full command, it won't work).
 
 It is assumed that you've already [connected your device](Getting-started) to ADB (no need for `UAD*`)
