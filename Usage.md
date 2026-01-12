@@ -19,7 +19,7 @@ You can think of view-switching buttons as "tabs" if you like.
 This is the "home-page" of the UADNG app, as it provides all of the frequently-used features. You should see (from left to right, top to bottom):
 
 1. "Select all" check-box
-2. Search bar. As of now, the search-engine is extremely bare-bones. It just finds packages where the ID (name) contains the query as an identical (case-sensitive and continuous) sub-string. In the next release, [it'll search descriptions](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/pull/977) as well!
+2. Search bar. As of now, the search-engine is rudimentary. It just finds packages where the ID (name) or description contains the query as an identical (case-sensitive and continuous) sub-string
 3. Filters:
 	1. user/profile (enumerated by the Android)
 	2. removal-level (from `uad_lists.json`)
