@@ -24,7 +24,7 @@ Summary of known vendors
 - [ ] Gionee
 - [x] Google
 - [x] Honor
-- [ ] HTC
+- [x] HTC
 - [x] Huawei
 - [x] Infinix
 - [x] LG
