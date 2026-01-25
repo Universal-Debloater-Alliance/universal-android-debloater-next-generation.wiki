@@ -149,7 +149,7 @@ Uninstall: `pm block <package>` + `pm clear <package>`
 
 ## Is this software safe?
 
-Yes, but only in the sense that you can't brick your phone. You *shouldn't* encounter bootloop but... We can't guarantee it 100%.
+Yes, but only in the sense that you can't brick your phone. You *shouldn't* encounter boot-loop but... We can't guarantee it 100%.
 
 We try to list all the packages we came across. Even those you should not delete. Those are classified in the **unsafe** list. This way, you know the purpose of each package.
 
