@@ -206,3 +206,13 @@ Common steps to perform a full reset:
 4. Proceed and perform a "clear data"
 
 If that doesn't work, search on your web-search-engine of choice for "recovery mode \<insert your device model or brand\>"
+
+***
+
+## How does UAD-NG compare to ADB AppControl?
+
+- **Open-source:** UAD-NG is fully open-source, allowing anyone to inspect, contribute to, or modify the code. In contrast, [ADB AppControl](https://adbappcontrol.com/) is not open source.
+- **Package descriptions:** UAD-NG provides detailed, community-driven descriptions for packages, helping users make informed decisions. ADB AppControl does not provide package descriptions and relies on a single maintainer for updates and information.
+- **Cost:** UAD-NG is completely free to use. ADB AppControl is not fully free—some features require payment or a license.
+
+For more information about ADB AppControl, visit [adbappcontrol.com](https://adbappcontrol.com/).
