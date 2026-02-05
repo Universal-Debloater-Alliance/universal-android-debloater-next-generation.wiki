@@ -52,3 +52,4 @@ Summary of known vendors
 | Germany | Telekom                         |
 | UK      | EE                              |
 | Italy   | TIM, Vodafone                   |
+| Japan   | Docomo                          |
