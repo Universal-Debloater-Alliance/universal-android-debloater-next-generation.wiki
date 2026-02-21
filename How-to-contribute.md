@@ -63,6 +63,7 @@ adb shell pm help
 
 - [SD Maid v2](https://github.com/d4rken-org/sdmaid-se) "Apps checker" feature can be useful to find info about the packages
 - [App-Manager](https://github.com/MuntashirAkon/AppManager), can also list many details about apps
+- [APK Studio](https://github.com/vaibhavpandeyvpz/apkstudio)
 - [`logcat` reader](https://github.com/darshanparajuli/LogcatReader) or [LogFox](https://f-droid.org/en/packages/com.f0x1d.logfox), to see parsed system logs
 
 ### Useful online services
