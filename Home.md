@@ -6,6 +6,7 @@ Packages are as well documented as possible to provide a better understanding of
 In any case, you **CANNOT** hard-brick your device with this software! That's the main point, right?
 
 To get started, please read the _[FAQ](FAQ)_ and the _[Getting started](Getting-started) page_.
+Terminal users can instead follow the [UAD CLI guide](UAD-CLI).
 
 
 ## Features
