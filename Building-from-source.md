@@ -15,13 +15,21 @@
     - [GZipped TAR](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/archive/refs/heads/main.tar.gz)
     - [ZIP](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/archive/refs/heads/main.zip)
 4. `cd` into your local repo
-5. And finally, build for distribution, or install for the current machine (respectively):
+5. And finally, build the GUI or CLI for distribution:
 ```sh
-cargo build --release
+cargo build --release -p uad-gui
 ```
 ```sh
-cargo install --path . --config 'build.rustflags="-C target-cpu=native"'
+cargo build --release -p uad-cli
 ```
+Or install the GUI or CLI for the current machine:
+```sh
+cargo install --path crates/uad-gui --config 'build.rustflags="-C target-cpu=native"'
+```
+```sh
+cargo install --path crates/uad-cli --config 'build.rustflags="-C target-cpu=native"'
+```
+
 > [!tip]
 > Both of those commands use the `release` profile by default. You might want the super-optimized [`opt`](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/4f25c200726f015b6c18e9a3372d11e200fb4c1d/Cargo.toml#L50-L56) by adding the `--profile=opt` flag. That's only recommended if you re-build rarely, as frequent rebuilding of `opt` defeats the purpose of using it (save time and energy)
 
