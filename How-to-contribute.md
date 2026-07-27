@@ -6,7 +6,7 @@ You can also add new packages:
 
 2) Try to document each new package and [create a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) (please [read this](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/main/CONTRIBUTING.md) first) or [create an issue](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/new/choose).
 
-The UAD-ng list is a JSON (we're [reconsidering that](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/discussions/608)) that can be found [here](Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/main/resources/assets/uad_lists.json) (for now) and [here](https://github.com/Universal-Debloater-Alliance/universal-android-preinstalled-lists) (future).
+The UAD-ng list is a JSON (we're [reconsidering that](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/discussions/608)) that can be found [here](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/main/resources/assets/uad_lists.json) (for now) and [here](https://github.com/Universal-Debloater-Alliance/universal-android-preinstalled-lists) (future).
 
 A package is defined like this:
 
