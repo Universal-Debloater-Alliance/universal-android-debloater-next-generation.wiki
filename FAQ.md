@@ -114,6 +114,14 @@ Before Android 6.x (Marshmallow), `pm disable <package>` or `pm disable-user --u
 
 ***
 
+## "Only root can delete system app for a particular user"
+
+See these posts:
+- [#1436: "Uninstall" doesn't work on Android 17](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/1436)
+- [#1440: Android 17 restricts uninstalling "system" apps that live on the read-only partition](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/discussions/1440)
+
+***
+
 ## What are the ADB commands used by UAD-NG?
 
 > [!note]
