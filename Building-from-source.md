@@ -30,14 +30,19 @@ cargo install --path crates/uad-gui --config 'build.rustflags="-C target-cpu=nat
 cargo install --path crates/uad-cli --config 'build.rustflags="-C target-cpu=native"'
 ```
 
-> [!tip]
-> Both of those commands use the `release` profile by default. You might want the super-optimized [`opt`](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/4f25c200726f015b6c18e9a3372d11e200fb4c1d/Cargo.toml#L50-L56) by adding the `--profile=opt` flag. That's only recommended if you re-build rarely, as frequent rebuilding of `opt` defeats the purpose of using it (save time and energy)
-
 To update, repeat from step#3. `git pull` is recommended if you want to update frequently (saves bandwidth).
 
-If you're a Nix user, start from step#3, and only do step#5 after running:
+## Nix
+
+With Nix and flakes enabled, skip the manual dependency setup. Clone the repository and enter its directory, then build the GUI or CLI:
+
 ```sh
-nix develop
+nix build           # GUI: result/bin/uad-ng
+nix build .#uad-cli  # CLI: result/bin/uad
 ```
+
+Run directly with `nix run` (GUI) or `nix run .#uad-cli -- --help` (CLI).
+
+For development, `nix develop` provides Rust, ADB, and the required libraries. Use the Cargo commands above inside that shell.
 
 [See also](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/432#issuecomment-2081324499)

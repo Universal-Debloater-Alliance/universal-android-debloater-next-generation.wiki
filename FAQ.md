@@ -125,7 +125,7 @@ See these posts:
 ## What are the ADB commands used by UAD-NG?
 
 > [!note]
-> We recommend reading the logs, or [the actual source code](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/main/src/core/sync.rs)
+> We recommend reading the logs, or [the actual source code](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/main/crates/uad-core/src/sync.rs)
 
 ### Android 6+
 
