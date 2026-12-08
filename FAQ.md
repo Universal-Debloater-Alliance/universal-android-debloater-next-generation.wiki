@@ -170,6 +170,8 @@ You can, for instance, freeze Play Store and Google Play Services (not recommend
 
 If you plan to replace stock apps (Gallery, Videos etc...), then you might like [Fossify](https://github.com/FossifyOrg/)
 
+See also [this collection](https://github.com/mayfrost/guides/blob/master/ALTERNATIVES.md) for more alternatives and replacements (for Android, Linux, Windows, etc...)
+
 ***
 
 ## When I filter by OEM, there's nothing
