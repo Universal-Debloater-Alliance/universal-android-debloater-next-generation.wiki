@@ -166,7 +166,7 @@ We try to list all the packages we came across. Even those you should not delete
 You can, for instance, freeze Play Store and Google Play Services (not recommended if you need WhatsApp, Discord, etc...). If you mostly use [apps from F-Droid](https://f-droid.org/en/packages/), de-googling shouldn't cause too much trouble.
 
 > [!tip]
-> If you want to "Un-Google" without major consequences, then you might be interested in [GmsCore](https://github.com/microg/GmsCore)
+> If you want to "Un-Google" without major consequences, then you might be interested in [GmsCore](https://github.com/microg/GmsCore) or [GrapheneOS](https://en.wikipedia.org/wiki/GrapheneOS) with [sandboxed GMS](https://grapheneos.org/features#sandboxed-google-play),
 
 If you plan to replace stock apps (Gallery, Videos etc...), then you might like [Fossify](https://github.com/FossifyOrg/)
 
