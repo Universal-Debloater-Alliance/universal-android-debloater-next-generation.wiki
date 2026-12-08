@@ -13,7 +13,7 @@ For Android devices, the BL is also responsible for [validating read-only storag
 > An unlocked BL makes your lock-screen useless, as thieves can read all of your data
 
 See also:
-- [Devices that you should avoid](https://github.com/melontini/bootloader-unlock-wall-of-shame)
+- [Devices that you should avoid](https://github.com/zenfyrdev/bootloader-unlock-wall-of-shame)
 - [More info about unlocking](https://consumerrights.wiki/w/Bootloader_unlocking)
 
 ## Content Provider
